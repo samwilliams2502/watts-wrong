@@ -83,7 +83,12 @@ const ITEMS = [
 
     if (item.grade || item.pat) {
       var meta = el("div", "listing__meta");
-      if (item.grade) meta.appendChild(el("span", "tag tag--grade" + (/^A/.test(item.grade) ? " tag--grade-a" : ""), "Grade " + item.grade));
+      if (item.grade) {
+        var g = el("a", "tag tag--grade" + (/^A/.test(item.grade) ? " tag--grade-a" : ""), "Grade " + item.grade);
+        g.href = "#grades";
+        g.title = { A: "Grade A: fully working, minimal signs of use", B: "Grade B: fully working, light marks or scuffs", C: "Grade C: fully working, visible cosmetic wear" }[item.grade.charAt(0)] || "";
+        meta.appendChild(g);
+      }
       if (item.pat) meta.appendChild(el("span", "tag tag--pat", "PAT tested"));
       body.appendChild(meta);
     }
