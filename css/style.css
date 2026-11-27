@@ -649,8 +649,8 @@ a:hover { text-decoration-thickness: 2px; }
 /* Hero: same-shape buttons; the sell button is filled and bold, the others outlined and quieter */
 .hero__actions .btn { min-height: 52px; padding: 0.8rem 1.5rem; }
 .hero__actions .btn--primary { font-weight: 700; box-shadow: 0 6px 18px rgba(200, 62, 43, 0.35); }
-.hero__actions .btn--secondary { font-weight: 500; color: var(--on-dark-2); border-color: rgba(242, 240, 234, 0.35); }
-.hero__actions .btn--secondary:hover { color: var(--ink); background: var(--on-dark); border-color: var(--on-dark); }
+.hero__actions .btn--secondary { font-weight: 600; color: var(--accent-amber-bright); border-color: var(--accent-amber); background: rgba(194, 120, 3, 0.08); }
+.hero__actions .btn--secondary:hover { color: var(--ink); background: var(--accent-amber-bright); border-color: var(--accent-amber-bright); }
 .hero__links a { color: var(--on-dark); font-weight: 600; text-decoration-color: var(--accent-amber-bright); }
 .scroll-cue svg { width: 30px; height: 30px; }
 
