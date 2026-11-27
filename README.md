@@ -6,6 +6,7 @@ Static website for Watts Wrong: we buy broken audio gear and coffee machines, re
 
 ```
 index.html      Home page
+serve.py        Local preview server (python serve.py)
 sell.html       Sell us your gear (form, what we buy, FAQ)
 for-sale.html   For sale (eBay link, featured items, our promise)
 hire.html       Equipment hire (QTX QX12PA PA speaker), rates, how it works, hire terms
@@ -25,15 +26,15 @@ The header and footer are copied into every page, between the `Shared header` an
 
 ## Preview locally
 
-Easiest: double-click `index.html` to open it in your browser.
-
-For something closer to the live site, run a tiny local server from this folder (needs Python installed):
+Run the little preview server from this folder (needs Python installed):
 
 ```
-python -m http.server 8000
+python serve.py
 ```
 
 Then open http://localhost:8000. To check the phone layout, open your browser's developer tools (F12) and turn on the device toolbar, set to about 375px wide.
+
+Links between pages have no `.html` ending (e.g. `/hire`), the same as the live site on GitHub Pages. `serve.py` handles that locally. Double-clicking the HTML files or using plain `python -m http.server` won't follow those links.
 
 ## Swapping in real before/after photos
 
