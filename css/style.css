@@ -8,9 +8,10 @@
    1. Design tokens
    -------------------------------------------------------------------------- */
 :root {
-  /* Colours: warm stone surfaces, charcoal ink, one hardware red.
-     All text pairings meet WCAG AA. */
-  --stone: #f5f4f0;           /* page background */
+  /* Colours: warm stone surfaces, charcoal ink, signal red, plus two hardware
+     accents (espresso brass and PAT-sticker green). Text pairings meet WCAG AA;
+     the bright amber is only used on dark backgrounds or for non-text detail. */
+  --stone: #f5f3ee;           /* page background */
   --stone-deep: #ebe9e3;      /* alternate bands, trust bar */
   --paper: #fbfaf7;           /* panels and cards */
   --ink: #18181b;             /* text, dark bands */
@@ -18,8 +19,15 @@
   --ink-3: #5c5c63;           /* tertiary text, metadata (6:1 on stone) */
   --line: #d6d3cd;            /* hairline borders on light surfaces */
   --line-dark: #34343a;       /* hairlines on charcoal */
-  --red: #c41e26;             /* accent: buttons, markers */
-  --red-deep: #9e161d;        /* hover, small red text */
+  --red: #c83e2b;             /* signal red: primary buttons, markers */
+  --red-deep: #9f2d1d;        /* hover, small red text */
+  --accent-amber: #c27803;    /* espresso brass / VU amber: borders, icons */
+  --accent-amber-tint: #fef3c7;
+  --accent-amber-text: #92400e; /* amber text on light surfaces */
+  --accent-amber-bright: #f59e0b; /* amber text on charcoal */
+  --accent-green: #15803d;    /* PAT safety green */
+  --accent-green-tint: #dcfce7;
+  --espresso: #24201e;        /* callout banners */
   --red-on-dark: #ff7b80;     /* red text on charcoal */
   --on-dark: #f2f0ea;         /* text on charcoal */
   --on-dark-2: #b9b7b0;       /* secondary text on charcoal */
@@ -160,7 +168,7 @@ a:hover { text-decoration-thickness: 2px; }
 
 .text-link { font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--red); padding-bottom: 1px; }
 .text-link::after { content: " \2192"; }
-.text-link:hover { color: var(--red-deep); }
+.text-link:hover { color: var(--accent-amber-text); border-bottom-color: var(--accent-amber); }
 
 /* --------------------------------------------------------------------------
    5. Header and navigation
@@ -213,7 +221,7 @@ a:hover { text-decoration-thickness: 2px; }
 .site-nav ul { list-style: none; margin: 0; padding: 0 var(--space-4) var(--space-3); }
 .site-nav a { display: block; padding: 0.85rem 0; text-decoration: none; font-weight: 600; border-bottom: var(--hairline); }
 .site-nav li:last-child a { border-bottom: 0; }
-.site-nav a:hover,
+.site-nav a:hover { color: var(--accent-amber-text); }
 .site-nav a[aria-current="page"] { color: var(--red-deep); }
 
 .no-js .nav-toggle { display: none; }
@@ -223,7 +231,25 @@ a:hover { text-decoration-thickness: 2px; }
 /* --------------------------------------------------------------------------
    6. Hero, page headers and trust bar
    -------------------------------------------------------------------------- */
-.hero { padding: var(--space-6) 0; }
+.hero {
+  position: relative; padding: var(--space-6) 0;
+  background: linear-gradient(180deg, #1c1a19 0%, #141312 100%);
+  border-bottom: 2px solid var(--red);
+}
+.hero::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0.06;
+  background-image: radial-gradient(circle, #fff 1px, transparent 1.4px);
+  background-size: 9px 9px;
+}
+.hero > .container { position: relative; }
+.status {
+  display: inline-flex; align-items: center; gap: 0.55rem;
+  margin: 0 0 var(--space-4); font-size: var(--fs-sm); font-weight: 500; color: var(--on-dark-2);
+}
+.status__led {
+  width: 8px; height: 8px; border-radius: 50%; background: #22c55e; flex: none;
+  box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.18), 0 0 8px 1px rgba(34, 197, 94, 0.7);
+}
 .hero h1 { max-width: 16ch; margin-bottom: var(--space-4); }
 .hero .lede { margin-bottom: var(--space-5); }
 .hero__meta { margin: var(--space-5) 0 0; color: var(--on-dark-2); font-size: var(--fs-sm); }
@@ -233,16 +259,18 @@ a:hover { text-decoration-thickness: 2px; }
 .page-header .lede { margin-bottom: 0; }
 .page-header .btn-group { margin-top: var(--space-4); }
 
-.trust-bar { background: var(--red); color: #fff; border-bottom: 1px solid var(--red-deep); }
+.trust-bar { background: #edeae2; color: var(--ink); border-bottom: var(--hairline); }
 .trust-bar ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); }
 .trust-bar li {
   display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.35rem;
   padding: var(--space-3) var(--space-2); text-align: center;
   font-family: var(--font-heading); font-weight: 700; font-size: 0.9rem; line-height: 1.2; letter-spacing: -0.01em;
-  border-left: 1px solid rgba(255, 255, 255, 0.35);
+  border-left: 1px solid #d3cfc5;
 }
 .trust-bar li:first-child { border-left: 0; }
-.trust-bar svg { width: 26px; height: 26px; flex: none; }
+.trust-bar svg { width: 24px; height: 24px; flex: none; color: var(--red); }
+.trust-bar li:first-child svg { color: var(--accent-green); }
+.trust-bar li:nth-child(2) svg { color: var(--accent-amber); }
 
 /* --------------------------------------------------------------------------
    7. Panels, lists and grids
@@ -293,8 +321,9 @@ a:hover { text-decoration-thickness: 2px; }
   font-family: var(--font-body); font-size: 0.82rem; font-weight: 500;
   border: var(--hairline); border-radius: var(--radius-xs); color: var(--ink-2); background: var(--stone);
 }
-.tag--grade { border-color: var(--ink); color: var(--ink); }
-.tag--pat { border-color: var(--red); color: var(--red-deep); }
+.tag--grade { border-color: #c9c4ba; color: var(--ink-2); background: #efece6; }
+.tag--grade-a { border-color: #f3d27a; color: var(--accent-amber-text); background: var(--accent-amber-tint); }
+.tag--pat { border-color: var(--accent-green); color: var(--accent-green); background: var(--accent-green-tint); }
 
 /* Bench log cards (before and after) */
 .bench { margin: 0; background: var(--paper); border: var(--hairline); border-radius: var(--radius-lg); overflow: hidden; }
@@ -351,7 +380,10 @@ a:hover { text-decoration-thickness: 2px; }
   width: 56px; height: 56px; padding: 8px; flex: none;
   color: var(--ink); background: var(--stone-deep); border: var(--hairline); border-radius: var(--radius);
 }
-.service-card__icon path:first-of-type { stroke: var(--red); }
+.service-card--audio { border-top: 3px solid var(--red); }
+.service-card--coffee { border-top: 3px solid var(--accent-amber); }
+.service-card--audio .service-card__icon { color: var(--red); background: #fbeae6; border-color: #f1c9c1; }
+.service-card--coffee .service-card__icon { color: var(--accent-amber); background: var(--accent-amber-tint); border-color: #f3d27a; }
 .service-card h3 { font-size: 1.45rem; margin-bottom: var(--space-2); }
 .service-card__desc { color: var(--ink-2); margin-bottom: var(--space-4); }
 
@@ -360,14 +392,17 @@ a:hover { text-decoration-thickness: 2px; }
   position: relative;
   padding: var(--space-3) var(--space-3) var(--space-3) calc(var(--space-3) + 3px);
   background: #efece6; border: 1px solid #e2dfd8; border-radius: var(--radius-sm);
-  transition: background 0.15s ease, border-color 0.15s ease;
+  transition: background 0.15s ease, border-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
 }
 .service-tiles li::before {
   content: ""; position: absolute; left: 0; top: var(--space-3); bottom: var(--space-3);
   width: 3px; border-radius: 0 2px 2px 0; background: var(--line); transition: background 0.15s ease;
 }
-.service-tiles li:hover { background: var(--paper); border-color: var(--line); }
-.service-tiles li:hover::before { background: var(--red); }
+.service-tiles li:hover { background: var(--paper); transform: translateY(-2px); box-shadow: 0 3px 8px rgba(24, 24, 27, 0.06); }
+.service-card--audio .service-tiles li:hover { border-color: #e7a99d; }
+.service-card--audio .service-tiles li:hover::before { background: var(--red); }
+.service-card--coffee .service-tiles li:hover { border-color: #e9bf5d; }
+.service-card--coffee .service-tiles li:hover::before { background: var(--accent-amber); }
 .service-tiles h4 { font-family: var(--font-body); font-size: 1rem; font-weight: 600; margin: 0 0 0.15rem; }
 .service-tiles p { margin: 0; font-size: 0.9rem; line-height: 1.45; color: var(--ink-3); }
 
@@ -375,14 +410,14 @@ a:hover { text-decoration-thickness: 2px; }
   margin-top: var(--space-4);
   display: grid; gap: var(--space-2);
   padding: var(--space-4);
-  background: var(--ink); color: var(--on-dark); border-radius: var(--radius-xl);
+  background: var(--espresso); color: var(--on-dark); border-radius: var(--radius-xl); border-left: 4px solid var(--accent-amber);
   text-decoration: none; transition: background 0.15s ease;
 }
-.services-callout:hover { background: #26262b; }
+.services-callout:hover { background: #2d2825; }
 .services-callout__text { color: var(--on-dark-2); }
 .services-callout__text strong { color: var(--on-dark); }
-.services-callout__cta { font-weight: 600; color: var(--on-dark); }
-.services-callout__cta span { display: inline-block; transition: transform 0.15s ease; color: var(--red-on-dark); }
+.services-callout__cta { font-weight: 600; color: var(--accent-amber-bright); }
+.services-callout__cta span { display: inline-block; transition: transform 0.15s ease; color: var(--accent-amber-bright); }
 .services-callout:hover .services-callout__cta span { transform: translateX(4px); }
 
 @media (min-width: 600px) {
@@ -502,7 +537,7 @@ a:hover { text-decoration-thickness: 2px; }
   .cta-band .container { grid-template-columns: 1fr auto; }
 
   .trust-bar li { flex-direction: row; gap: 0.7rem; padding: var(--space-4); font-size: 1.15rem; }
-  .trust-bar svg { width: 30px; height: 30px; }
+  .trust-bar svg { width: 26px; height: 26px; }
 
   .nav-toggle { display: none; }
   .site-nav,

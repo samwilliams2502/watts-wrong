@@ -83,7 +83,7 @@ const ITEMS = [
 
     if (item.grade || item.pat) {
       var meta = el("div", "listing__meta");
-      if (item.grade) meta.appendChild(el("span", "tag tag--grade", "Grade " + item.grade));
+      if (item.grade) meta.appendChild(el("span", "tag tag--grade" + (/^A/.test(item.grade) ? " tag--grade-a" : ""), "Grade " + item.grade));
       if (item.pat) meta.appendChild(el("span", "tag tag--pat", "PAT tested"));
       body.appendChild(meta);
     }
