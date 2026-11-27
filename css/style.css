@@ -224,6 +224,11 @@ a:hover { text-decoration-thickness: 2px; }
 .site-nav a:hover { color: var(--accent-amber-text); }
 .site-nav a[aria-current="page"] { color: var(--red-deep); }
 
+.site-nav a.nav-hire::after {
+  content: "New"; margin-left: 0.4rem; padding: 0.05rem 0.35rem; vertical-align: 0.1em;
+  font-size: 0.7rem; font-weight: 600; color: var(--accent-amber-text); background: var(--accent-amber-tint);
+  border: 1px solid #f3d27a; border-radius: var(--radius-xs);
+}
 .no-js .nav-toggle { display: none; }
 .no-js .site-nav { display: block; position: static; }
 .no-js .site-header__inner { flex-wrap: wrap; }
@@ -510,6 +515,37 @@ a:hover { text-decoration-thickness: 2px; }
 
 /* Instrument-style numbers: prices, step numbers, specs */
 .price, .num, .spec-list, .rates, .bench dl { font-variant-numeric: tabular-nums; }
+
+/* Homepage PA hire section */
+.btn--hire { background: transparent; color: var(--accent-amber-bright); border-color: var(--accent-amber); }
+.btn--hire:hover { background: var(--accent-amber); color: var(--ink); }
+.hire-promo { background: var(--accent-amber-tint); border-top: 3px solid var(--accent-amber); }
+.hire-promo__grid { display: grid; gap: var(--space-5); align-items: center; }
+.hire-promo__kicker {
+  display: inline-block; margin-bottom: var(--space-3); padding: 0.2rem 0.6rem;
+  font-size: var(--fs-sm); font-weight: 600; color: var(--accent-amber-text);
+  background: #fde68a; border-radius: var(--radius-xs);
+}
+.hire-promo .lede { color: var(--ink-2); }
+.hire-promo__facts { list-style: none; margin: 0 0 var(--space-4); padding: 0; display: grid; gap: var(--space-2); }
+.hire-promo__facts li { position: relative; padding-left: 1.4rem; color: var(--ink); }
+.hire-promo__facts li::before {
+  content: ""; position: absolute; left: 0; top: 0.55em; width: 8px; height: 8px;
+  background: var(--accent-amber); border-radius: 50%;
+}
+.hire-promo__price { font-size: var(--fs-lg); margin-bottom: var(--space-4); color: var(--ink-2); }
+.hire-promo__price .price { color: var(--ink); }
+.hire-promo__card {
+  margin: 0; background: var(--paper); border: 1px solid #f3d27a; border-radius: var(--radius-lg); overflow: hidden;
+  box-shadow: 0 10px 30px rgba(146, 64, 14, 0.12);
+}
+.hire-promo__card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-bottom: 1px solid #f3d27a; }
+.hire-promo__card figcaption { display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem var(--space-3); padding: var(--space-3) var(--space-4); }
+.hire-promo__card figcaption strong { font-family: var(--font-heading); font-size: 1.1rem; }
+.hire-promo__card figcaption span:last-child { width: 100%; color: var(--ink-3); font-size: var(--fs-sm); }
+@media (min-width: 860px) {
+  .hire-promo__grid { grid-template-columns: 6fr 5fr; gap: var(--space-7); }
+}
 
 /* --------------------------------------------------------------------------
    9. Footer
