@@ -446,3 +446,5 @@ a:hover { text-decoration-color: currentColor; }
 }
 
 .form-fallback { margin-top: var(--space-3); font-size: var(--fs-sm); color: var(--muted); text-align: center; }
+
+.note-box--tight { margin: 0 0 var(--space-4); }
