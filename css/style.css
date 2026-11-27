@@ -627,6 +627,22 @@ a:hover { text-decoration-thickness: 2px; }
 .hire-notes strong { color: var(--ink); }
 .hire-notes--compact { background: rgba(255, 255, 255, 0.6); }
 
+/* Bench repairs: featured restoration with a single photo */
+.bench__single { position: relative; border-bottom: var(--hairline); }
+.bench__single img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
+.bench--feature { border-top: 3px solid var(--red); }
+.bench__note { margin: var(--space-3) 0 0; font-size: 0.8rem; color: var(--ink-3); }
+@media (min-width: 600px) and (max-width: 859px) { .bench-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 860px) {
+  .bench-grid { grid-template-columns: repeat(3, 1fr); }
+  /* Featured card spans the full row with photo beside the log */
+  .bench--feature { grid-column: 1 / -1; display: grid; grid-template-columns: 5fr 7fr; }
+  .bench--feature .bench__single { border-bottom: 0; border-right: var(--hairline); }
+  .bench--feature .bench__single img { height: 100%; aspect-ratio: auto; max-height: 520px; }
+  .bench--feature figcaption { padding: var(--space-5); align-self: center; }
+  .bench--feature h3 { font-size: 1.6rem; }
+}
+
 /* --------------------------------------------------------------------------
    9. Footer
    -------------------------------------------------------------------------- */
