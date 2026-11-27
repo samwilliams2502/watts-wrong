@@ -8,7 +8,7 @@
   <!-- Icons -->
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-  <meta name="theme-color" content="#c41e26">
+  <meta name="theme-color" content="#f5f4f0">
 
   <!-- Link previews (Open Graph / Twitter). If you move to a custom domain,
        replace https://samwilliams2502.github.io/watts-wrong/ with your domain in these tags on every page. -->
@@ -29,7 +29,7 @@
   <script>document.documentElement.classList.remove("no-js");</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/nav.js" defer></script>
   <script src="js/items.js" defer></script>
@@ -66,44 +66,56 @@
 
   <main id="main">
     <!-- Intro -->
-    <section class="page-header">
+    <section class="page-header band" aria-labelledby="sale-title">
       <div class="container">
-        <span class="eyebrow eyebrow--light">For sale</span>
-        <h1>Fixed, tested and ready for a new home.</h1>
-        <p>Every item we sell has been repaired and properly tested. If it plugs into the mains, it's PAT tested too. We tell you exactly what was wrong and what we fixed, scuffs and all.</p>
-        <div class="btn-group page-header__actions">
+        <span class="eyebrow">For sale</span>
+        <h1 id="sale-title">Refurbished audio and coffee equipment</h1>
+        <p class="lede">Every item is repaired, bench tested and graded, and PAT tested if it's mains powered. Each listing states the original fault and the work carried out.</p>
+        <div class="btn-group">
           <!-- Replace [EBAY-STORE] with your eBay shop name -->
-          <a class="btn btn--primary" href="https://www.ebay.co.uk/str/[EBAY-STORE]" target="_blank" rel="noopener">See everything on our eBay shop</a>
+          <a class="btn btn--primary" href="https://www.ebay.co.uk/str/[EBAY-STORE]" target="_blank" rel="noopener">View our eBay shop</a>
         </div>
       </div>
     </section>
 
     <!-- Featured items (edit them in js/items.js) -->
-    <section class="section" aria-labelledby="featured-title">
+    <section class="band band--alt" aria-labelledby="featured-title">
       <div class="container">
-        <h2 id="featured-title">Featured items</h2>
-        <p class="section-intro">A few of our latest fixes. Tap through to eBay to buy, ask questions or see more photos.</p>
+        <div class="band__head">
+          <span class="eyebrow">In stock</span>
+          <h2 id="featured-title">Featured items</h2>
+          <p>Buy, ask questions or see more photos on eBay.</p>
+        </div>
         <div class="items-grid" id="items-grid"></div>
         <div class="items-empty" id="items-empty" hidden>
-          <p><strong>Nothing listed right now.</strong> Follow us on <a href="https://www.instagram.com/[INSTAGRAM-HANDLE]/" rel="noopener">Instagram</a> for new drops.</p>
+          <p><strong>Nothing listed right now.</strong> Follow us on <a href="https://www.instagram.com/[INSTAGRAM-HANDLE]/" rel="noopener">Instagram</a> for new stock.</p>
         </div>
         <noscript>
           <div class="items-empty">
-            <p>See our latest items on <a href="https://www.ebay.co.uk/str/[EBAY-STORE]">our eBay shop</a>.</p>
+            <p>See our current stock on <a href="https://www.ebay.co.uk/str/[EBAY-STORE]">our eBay shop</a>.</p>
           </div>
         </noscript>
       </div>
     </section>
 
-    <!-- Our promise -->
-    <section class="section section--alt" aria-labelledby="promise-title">
-      <div class="container container--narrow">
-        <div class="promise">
+    <!-- Grading and promise -->
+    <section class="band" aria-labelledby="promise-title">
+      <div class="container split">
+        <div class="split__intro">
+          <span class="eyebrow">Standards</span>
           <h2 id="promise-title">Our promise</h2>
-          <ul class="promise__list">
-            <li><strong>PAT tested.</strong> Every mains-powered item is safety tested before it leaves us.</li>
-            <li><strong>[30]-day returns.</strong> Not happy? Send it back within [30] days and we'll put it right.</li>
-            <li><strong>Honest fault history.</strong> We tell you what was broken, what we did, and anything that's still not perfect.</li>
+          <ul class="ruled ruled--check">
+            <li><strong>PAT tested.</strong> Every mains-powered item is safety tested before sale.</li>
+            <li><strong>[30]-day returns.</strong> If something isn't right, return it within [30] days.</li>
+            <li><strong>Full fault history.</strong> The original fault, the repair, and any cosmetic marks.</li>
+          </ul>
+        </div>
+        <div>
+          <h3 id="grades-title">Condition grades</h3>
+          <ul class="spec-list" aria-labelledby="grades-title">
+            <li><span class="tag tag--grade">Grade A</span><span>Fully working, minimal signs of use</span></li>
+            <li><span class="tag tag--grade">Grade B</span><span>Fully working, light marks or scuffs</span></li>
+            <li><span class="tag tag--grade">Grade C</span><span>Fully working, visible cosmetic wear</span></li>
           </ul>
         </div>
       </div>
@@ -119,7 +131,7 @@
             <svg class="logo__bolt" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 2 4 14h6.5L9 22l11-13h-7z"/></svg>
             Watts Wrong
           </a>
-          <p>Broken audio gear and coffee machines, repaired and rehomed. Based in the UK.</p>
+          <p>Repair and refurbishment of audio equipment and coffee machines. Based in the UK.</p>
         </div>
         <div>
           <h2>Get in touch</h2>

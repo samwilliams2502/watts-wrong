@@ -8,7 +8,7 @@
   <!-- Icons -->
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-  <meta name="theme-color" content="#c41e26">
+  <meta name="theme-color" content="#f5f4f0">
 
   <!-- Link previews (Open Graph / Twitter). If you move to a custom domain,
        replace https://samwilliams2502.github.io/watts-wrong/ with your domain in these tags on every page. -->
@@ -29,7 +29,7 @@
   <script>document.documentElement.classList.remove("no-js");</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/nav.js" defer></script>
   <!-- Analytics: GoatCounter (privacy-friendly, no cookies).
@@ -65,77 +65,71 @@
 
   <main id="main">
     <!-- Intro -->
-    <section class="page-header">
+    <section class="page-header band" aria-labelledby="sell-title">
       <div class="container">
-        <span class="eyebrow eyebrow--light">Sell us your gear</span>
-        <h1>Got something broken? We'll take it off your hands.</h1>
-        <p>We buy faulty, broken and untested audio gear and coffee machines, even if they're completely dead. Tell us what you've got, send a few photos, and we'll come back with an offer.</p>
-        <div class="btn-group page-header__actions">
-          <a class="btn btn--primary" href="#form">Tell us what you've got</a>
+        <span class="eyebrow">Sell us your gear</span>
+        <h1 id="sell-title">We buy faulty audio equipment and coffee machines.</h1>
+        <p class="lede">Broken, faulty or untested, including units that won't power on at all. Send us the make, model, fault and a few photos, and we'll reply with an offer.</p>
+        <div class="btn-group">
+          <a class="btn btn--primary" href="#form">Get an offer</a>
         </div>
       </div>
     </section>
 
-    <!-- What we're looking for -->
-    <section class="section" aria-labelledby="want-title">
-      <div class="container">
-        <h2 id="want-title">What we're looking for</h2>
-        <p class="section-intro">Working, broken, or somewhere in between. Here's the kind of kit we love to see.</p>
-        <div class="grid grid--2">
-          <article class="card">
-            <div class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><circle cx="12" cy="14" r="4"/><circle cx="12" cy="6.5" r="1.5"/></svg>
-            </div>
-            <h3>Audio</h3>
-            <ul>
-              <li>PA speakers and studio monitors</li>
-              <li>Mixers and DJ gear (decks, controllers, CDJs)</li>
-              <li>Turntables</li>
-              <li>Hi-fi amps and receivers</li>
-              <li>Cassette decks</li>
-            </ul>
-          </article>
-          <article class="card">
-            <div class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h12v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 10h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M8 2v3M12 2v3"/><path d="M3 22h15"/></svg>
-            </div>
-            <h3>Coffee machines</h3>
-            <ul>
-              <li>Sage</li>
-              <li>De'Longhi</li>
-              <li>Gaggia</li>
-              <li>Other bean-to-cup machines</li>
-              <li>Espresso machines</li>
+    <!-- What we buy / don't buy (split) -->
+    <section class="band band--alt" aria-labelledby="want-title">
+      <div class="container split">
+        <div class="split__intro">
+          <span class="eyebrow">What we buy</span>
+          <h2 id="want-title">What we're looking for</h2>
+          <p class="lede">Audio and coffee machines are our speciality, but we'll consider any electronics. If you're not sure, send the details anyway.</p>
+        </div>
+        <div class="grid">
+          <div class="grid grid--2">
+            <article class="panel">
+              <h3>Audio</h3>
+              <ul class="ruled ruled--check">
+                <li>PA speakers and studio monitors</li>
+                <li>Mixers, decks, controllers and CDJs</li>
+                <li>Turntables</li>
+                <li>Hi-fi amplifiers and receivers</li>
+                <li>Cassette decks</li>
+              </ul>
+            </article>
+            <article class="panel">
+              <h3>Coffee machines</h3>
+              <ul class="ruled ruled--check">
+                <li>Sage</li>
+                <li>De'Longhi</li>
+                <li>Gaggia</li>
+                <li>Other bean-to-cup machines</li>
+                <li>Espresso machines</li>
+              </ul>
+            </article>
+          </div>
+          <article class="panel">
+            <h3 id="nope-title">What we don't buy</h3>
+            <ul class="ruled ruled--cross">
+              <li>Phones</li>
+              <li>TVs</li>
+              <li>E-bikes and scooters</li>
+              <li>Microwaves</li>
             </ul>
           </article>
         </div>
-        <div class="note-box">
-          <p><strong>Not sure? Send it anyway.</strong> Audio and coffee machines are our favourites, but we'll consider any electronics.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- What we don't buy -->
-    <section class="section section--alt" aria-labelledby="nope-title">
-      <div class="container">
-        <h2 id="nope-title">What we don't buy</h2>
-        <p class="section-intro">A few things we have to say no to, to save you the trouble.</p>
-        <ul class="nope-list">
-          <li>Phones</li>
-          <li>TVs</li>
-          <li>E-bikes and scooters</li>
-          <li>Microwaves</li>
-        </ul>
       </div>
     </section>
 
     <!-- The form -->
-    <section class="section" id="form" aria-labelledby="form-title">
+    <section class="band" id="form" aria-labelledby="form-title">
       <div class="container container--narrow">
-        <h2 id="form-title">Tell us what you've got</h2>
-        <p class="section-intro">Takes about two minutes. A few clear photos (including any labels or the back panel) help us give you a better offer.</p>
-        <div class="note-box note-box--tight">
-          <p><strong>Collection or post?</strong> We collect within about 20–30 km (roughly 12–18 miles) of [Bath / your area]. Any further than that, you'll need to post it to us.</p>
+        <div class="band__head">
+          <span class="eyebrow">Get an offer</span>
+          <h2 id="form-title">Tell us about the item</h2>
+          <p>It takes about two minutes. Clear photos of the rating plate or back panel help us price it accurately.</p>
+        </div>
+        <div class="note note--before">
+          <p><strong>Collection or post:</strong> we collect within 20 miles of our workshop in [Bath / your area]. Further away, you'll need to post it to us.</p>
         </div>
         <div class="form-embed">
           <!--
@@ -151,50 +145,56 @@
     </section>
 
     <!-- What happens next -->
-    <section class="section section--dark" aria-labelledby="next-title">
-      <div class="container">
-        <h2 id="next-title">What happens next</h2>
+    <section class="band band--dark" aria-labelledby="next-title">
+      <div class="container split">
+        <div class="split__intro">
+          <span class="eyebrow">After you submit</span>
+          <h2 id="next-title">What happens next</h2>
+        </div>
         <ol class="steps">
-          <li class="step">
-            <h3>We take a look</h3>
-            <p>We read every submission and check out your photos.</p>
+          <li>
+            <h3>We review the details</h3>
+            <p>We check the photos and fault description, and may ask a question or two.</p>
           </li>
-          <li class="step">
+          <li>
             <h3>You hear back within [48 hours]</h3>
-            <p>Either with an offer or a polite no. Either way, you're not committed to anything.</p>
+            <p>With an offer, or a clear explanation if it isn't something we can take on. You're under no obligation.</p>
           </li>
-          <li class="step">
-            <h3>We collect, or you post</h3>
-            <p>We collect within about 20–30 km (roughly 12–18 miles) of [Bath / your area]. Any further than that, you'll need to post it to us.</p>
+          <li>
+            <h3>We collect, or you post it</h3>
+            <p>We collect within 20 miles of our workshop in [Bath / your area]. Further away, you post it to us.</p>
           </li>
         </ol>
       </div>
     </section>
 
     <!-- FAQ -->
-    <section class="section" aria-labelledby="faq-title">
+    <section class="band" aria-labelledby="faq-title">
       <div class="container container--narrow">
-        <h2 id="faq-title">Questions people ask</h2>
+        <div class="band__head">
+          <span class="eyebrow">FAQ</span>
+          <h2 id="faq-title">Common questions</h2>
+        </div>
         <div class="faq">
           <details>
-            <summary>Do you buy completely dead items?</summary>
-            <p>Yes. Dead, smoking, silent, leaking: we'll still take a look. Plenty of "dead" kit just needs a fuse, a capacitor or a good clean. The offer will reflect the state it's in, but don't let that put you off asking.</p>
+            <summary>Do you buy items that don't power on at all?</summary>
+            <p>Yes. Many units that appear dead have a failed fuse, power supply capacitor or switch. The offer will reflect the condition, but it's always worth asking.</p>
           </details>
           <details>
             <summary>How do you work out an offer?</summary>
-            <p>We look at what the item sells for once it's repaired, what's likely wrong with it, and how much parts and time it'll need. Then we offer a fair price that leaves room for us to fix it properly. Good photos and an honest description of the fault help us get it right.</p>
+            <p>We look at the resale value once repaired, the likely fault, and the parts and bench time needed. Accurate photos and a clear fault description help us price it properly.</p>
           </details>
           <details>
-            <summary>Do I have to pay for postage?</summary>
-            <p>If you're further than about 20–30 km from us, you'll need to post it, and we'll talk postage through with you before you send anything. If you're closer than that, we'll come and collect it.</p>
+            <summary>Who pays for postage?</summary>
+            <p>If you're more than 20 miles from our workshop you'll need to post it, and we'll agree postage with you before anything is sent. Within 20 miles, we collect.</p>
           </details>
           <details>
-            <summary>What if I change my mind?</summary>
-            <p>No problem. An offer is just an offer. Nothing is agreed until you say yes, and you can back out any time before we've collected it or you've posted it.</p>
+            <summary>Can I change my mind after an offer?</summary>
+            <p>Yes. Nothing is agreed until you accept, and you can withdraw at any point before we collect the item or you post it.</p>
           </details>
           <details>
-            <summary>Do you buy working gear too?</summary>
-            <p>Sometimes, yes. If it's in our wheelhouse, send it over and we'll let you know.</p>
+            <summary>Do you buy working equipment?</summary>
+            <p>Sometimes. If it's audio or coffee equipment, send us the details and we'll let you know.</p>
           </details>
         </div>
       </div>
@@ -210,7 +210,7 @@
             <svg class="logo__bolt" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 2 4 14h6.5L9 22l11-13h-7z"/></svg>
             Watts Wrong
           </a>
-          <p>Broken audio gear and coffee machines, repaired and rehomed. Based in the UK.</p>
+          <p>Repair and refurbishment of audio equipment and coffee machines. Based in the UK.</p>
         </div>
         <div>
           <h2>Get in touch</h2>
