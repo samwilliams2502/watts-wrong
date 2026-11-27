@@ -362,7 +362,7 @@ a:hover { text-decoration-color: currentColor; }
   border: 2px solid var(--ink);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-card);
-  padding: var(--space-4) var(--space-3);
+  padding: var(--space-3) var(--space-2);
 }
 .form-embed iframe { display: block; width: 100%; min-height: 500px; border: 0; }
 .form-embed__placeholder {
@@ -444,3 +444,5 @@ a:hover { text-decoration-color: currentColor; }
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+.form-fallback { margin-top: var(--space-3); font-size: var(--fs-sm); color: var(--muted); text-align: center; }

@@ -40,6 +40,6 @@ Search the code for `[` to find them all. So far:
 - `[INSTAGRAM-HANDLE]` and `[TIKTOK-HANDLE]` in the footer of every page
 - `[30]`-day returns on the home page
 - Before/after images in `images/`
-- Sell page: the Tally form. Paste the embed code (Tally: Share > Embed > Standard) where `sell.html` says `[PASTE TALLY EMBED CODE HERE]`, replacing the placeholder `<div>` under it
+- Sell page: the Tally form (ID GelY6Q) is embedded. To use a different form, change the ID in `sell.html` (iframe and fallback link)
 - Sell page: `[48 hours]` reply time and `[Bath / your area]` collection area
 - Sell page: the FAQ answers are sensible starting points, edit to suit
