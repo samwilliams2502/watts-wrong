@@ -266,7 +266,7 @@ a:hover { text-decoration-color: currentColor; }
 /* Steps */
 .steps { list-style: none; padding: 0; margin: 0; counter-reset: step; }
 .step {
-  counter-increment: step; position: relative;
+  counter-increment: step; position: relative; color: var(--ink);
   padding: var(--space-4) var(--space-4) var(--space-4) 4.5rem;
   background: var(--white); border: 2px solid var(--ink); border-radius: var(--radius-lg);
 }
@@ -323,6 +323,77 @@ a:hover { text-decoration-color: currentColor; }
 .placeholder-note {
   border: 2px dashed var(--red-deep); border-radius: var(--radius-lg);
   padding: var(--space-5) var(--space-4); text-align: center; color: var(--muted);
+}
+
+/* --------------------------------------------------------------------------
+   6b. Sell page
+   -------------------------------------------------------------------------- */
+.container--narrow { max-width: 780px; }
+
+.eyebrow--light { color: var(--cream); }
+.page-header h1 { max-width: 18ch; }
+.page-header__actions { margin-top: var(--space-4); }
+
+.note-box {
+  margin-top: var(--space-5);
+  padding: var(--space-4);
+  background: var(--cream-deep);
+  border-left: 6px solid var(--red);
+  border-radius: var(--radius);
+}
+.note-box p { margin: 0; }
+
+.nope-list { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.nope-list li {
+  display: inline-flex; align-items: center; gap: var(--space-2);
+  padding: 0.5rem 1rem; font-weight: 700;
+  background: var(--white); border: 2px solid var(--ink); border-radius: 999px;
+}
+.nope-list li::before {
+  content: "\00d7"; /* multiplication sign as a cross */
+  display: grid; place-items: center; width: 1.4rem; height: 1.4rem;
+  background: var(--red); color: var(--cream); border-radius: 50%;
+  font-size: 1.1rem; line-height: 1;
+}
+
+/* Tally form wrapper: full width, sits in a card */
+.form-embed {
+  background: var(--white);
+  border: 2px solid var(--ink);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  padding: var(--space-4) var(--space-3);
+}
+.form-embed iframe { display: block; width: 100%; min-height: 500px; border: 0; }
+.form-embed__placeholder {
+  border: 2px dashed var(--red-deep); border-radius: var(--radius);
+  padding: var(--space-5) var(--space-4); text-align: center; color: var(--muted);
+}
+.form-embed__placeholder p:last-child { margin: 0; }
+
+/* FAQ using <details> */
+.faq { display: grid; gap: var(--space-3); }
+.faq details {
+  background: var(--white); border: 2px solid var(--ink); border-radius: var(--radius);
+}
+.faq summary {
+  list-style: none; cursor: pointer;
+  display: flex; justify-content: space-between; align-items: center; gap: var(--space-3);
+  padding: var(--space-3) var(--space-4); min-height: 48px;
+  font-weight: 700; font-size: 1.05rem;
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after {
+  content: "+"; flex: none;
+  display: grid; place-items: center; width: 1.8rem; height: 1.8rem;
+  background: var(--red); color: var(--cream); border-radius: 50%;
+  font-size: 1.3rem; line-height: 1; transition: transform 0.2s ease;
+}
+.faq details[open] summary::after { transform: rotate(45deg); }
+.faq details p { margin: 0; padding: 0 var(--space-4) var(--space-4); color: var(--muted); }
+
+@media (min-width: 600px) {
+  .form-embed { padding: var(--space-5); }
 }
 
 /* --------------------------------------------------------------------------

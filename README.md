@@ -1,4 +1,4 @@
-# Watts Wrong
+﻿# Watts Wrong
 
 Static website for Watts Wrong: we buy broken audio gear and coffee machines, repair them, and resell them. Hosted on GitHub Pages. Plain HTML and CSS with a tiny bit of vanilla JavaScript for the mobile menu. No frameworks, no build step, no npm.
 
@@ -6,7 +6,7 @@ Static website for Watts Wrong: we buy broken audio gear and coffee machines, re
 
 ```
 index.html      Home page
-sell.html       Sell us your gear (placeholder, built in stage 2)
+sell.html       Sell us your gear (form, what we buy, FAQ)
 for-sale.html   For sale (placeholder, built in stage 3)
 about.html      About us (placeholder, built in stage 3)
 css/style.css   The one stylesheet. Design tokens (colours, fonts, spacing) are at the top.
@@ -40,3 +40,6 @@ Search the code for `[` to find them all. So far:
 - `[INSTAGRAM-HANDLE]` and `[TIKTOK-HANDLE]` in the footer of every page
 - `[30]`-day returns on the home page
 - Before/after images in `images/`
+- Sell page: the Tally form. Paste the embed code (Tally: Share > Embed > Standard) where `sell.html` says `[PASTE TALLY EMBED CODE HERE]`, replacing the placeholder `<div>` under it
+- Sell page: `[48 hours]` reply time and `[Bath / your area]` collection area
+- Sell page: the FAQ answers are sensible starting points, edit to suit

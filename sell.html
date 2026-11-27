@@ -39,17 +39,137 @@
   <!-- ===== End shared header ===== -->
 
   <main id="main">
+    <!-- Intro -->
     <section class="page-header">
       <div class="container">
-        <h1>Sell us your gear</h1>
-        <p>Got something broken? We'll take it off your hands.</p>
+        <span class="eyebrow eyebrow--light">Sell us your gear</span>
+        <h1>Got something broken? We'll take it off your hands.</h1>
+        <p>We buy faulty, broken and untested audio gear and coffee machines, even if they're completely dead. Tell us what you've got, send a few photos, and we'll come back with an offer.</p>
+        <div class="btn-group page-header__actions">
+          <a class="btn btn--primary" href="#form">Tell us what you've got</a>
+        </div>
       </div>
     </section>
-    <section class="section">
+
+    <!-- What we're looking for -->
+    <section class="section" aria-labelledby="want-title">
       <div class="container">
-        <div class="placeholder-note">
-          <p>The full sell page (with the form) is coming in the next stage.</p>
-          <a class="btn btn--primary" href="index.html">Back to home</a>
+        <h2 id="want-title">What we're looking for</h2>
+        <p class="section-intro">Working, broken, or somewhere in between. Here's the kind of kit we love to see.</p>
+        <div class="grid grid--2">
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><circle cx="12" cy="14" r="4"/><circle cx="12" cy="6.5" r="1.5"/></svg>
+            </div>
+            <h3>Audio</h3>
+            <ul>
+              <li>PA speakers and studio monitors</li>
+              <li>Mixers and DJ gear (decks, controllers, CDJs)</li>
+              <li>Turntables</li>
+              <li>Hi-fi amps and receivers</li>
+              <li>Cassette decks</li>
+            </ul>
+          </article>
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h12v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 10h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M8 2v3M12 2v3"/><path d="M3 22h15"/></svg>
+            </div>
+            <h3>Coffee machines</h3>
+            <ul>
+              <li>Sage</li>
+              <li>De'Longhi</li>
+              <li>Gaggia</li>
+              <li>Other bean-to-cup machines</li>
+              <li>Espresso machines</li>
+            </ul>
+          </article>
+        </div>
+        <div class="note-box">
+          <p><strong>Not sure? Send it anyway.</strong> Audio and coffee machines are our favourites, but we'll consider any electronics.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- What we don't buy -->
+    <section class="section section--alt" aria-labelledby="nope-title">
+      <div class="container">
+        <h2 id="nope-title">What we don't buy</h2>
+        <p class="section-intro">A few things we have to say no to, to save you the trouble.</p>
+        <ul class="nope-list">
+          <li>Phones</li>
+          <li>TVs</li>
+          <li>E-bikes and scooters</li>
+          <li>Microwaves</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- The form -->
+    <section class="section" id="form" aria-labelledby="form-title">
+      <div class="container container--narrow">
+        <h2 id="form-title">Tell us what you've got</h2>
+        <p class="section-intro">Takes about two minutes. A few clear photos (including any labels or the back panel) help us give you a better offer.</p>
+        <div class="form-embed">
+          <!--
+            PASTE YOUR TALLY EMBED CODE BELOW, replacing the placeholder <div>.
+            In Tally: Share > Embed > Standard. Turn on "Transparent background"
+            and "Dynamic height" so it blends in and has no inner scrollbar.
+          -->
+          <!-- [PASTE TALLY EMBED CODE HERE] -->
+          <div class="form-embed__placeholder">
+            <p><strong>Our form is coming very soon.</strong></p>
+            <p> In the meantime, email us at <a href="mailto:[EMAIL]">[EMAIL]</a> with photos and what's wrong.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- What happens next -->
+    <section class="section section--dark" aria-labelledby="next-title">
+      <div class="container">
+        <h2 id="next-title">What happens next</h2>
+        <ol class="steps">
+          <li class="step">
+            <h3>We take a look</h3>
+            <p>We read every submission and check out your photos.</p>
+          </li>
+          <li class="step">
+            <h3>You hear back within [48 hours]</h3>
+            <p>Either with an offer or a polite no. Either way, you're not committed to anything.</p>
+          </li>
+          <li class="step">
+            <h3>We collect, or you post</h3>
+            <p>We can collect around [Bath / your area]. Otherwise, you post it to us.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" aria-labelledby="faq-title">
+      <div class="container container--narrow">
+        <h2 id="faq-title">Questions people ask</h2>
+        <div class="faq">
+          <details>
+            <summary>Do you buy completely dead items?</summary>
+            <p>Yes. Dead, smoking, silent, leaking: we'll still take a look. Plenty of "dead" kit just needs a fuse, a capacitor or a good clean. The offer will reflect the state it's in, but don't let that put you off asking.</p>
+          </details>
+          <details>
+            <summary>How do you work out an offer?</summary>
+            <p>We look at what the item sells for once it's repaired, what's likely wrong with it, and how much parts and time it'll need. Then we offer a fair price that leaves room for us to fix it properly. Good photos and an honest description of the fault help us get it right.</p>
+          </details>
+          <details>
+            <summary>Do I have to pay for postage?</summary>
+            <p>If we agree a price and you're posting it, we'll talk postage through with you before you send anything. For bigger items we can often arrange a courier, or collect if you're near [Bath / your area].</p>
+          </details>
+          <details>
+            <summary>What if I change my mind?</summary>
+            <p>No problem. An offer is just an offer. Nothing is agreed until you say yes, and you can back out any time before we've collected it or you've posted it.</p>
+          </details>
+          <details>
+            <summary>Do you buy working gear too?</summary>
+            <p>Sometimes, yes. If it's in our wheelhouse, send it over and we'll let you know.</p>
+          </details>
         </div>
       </div>
     </section>
