@@ -82,4 +82,4 @@ Search the code for `[` to find them all:
 - `[TOWN]` and `[COUNTY]` in the structured data at the top of `index.html`
 - Privacy notice (`privacy.html`): `[DATE]` and `[12 months]` retention period. Also add a link to the privacy notice inside your Tally form
 - Homepage "Featured refurbished gear": the three sample listings and prices are made up. Replace or remove before launch
-- Hire page (`hire.html`): speaker specs `[POWER]`, `[INPUTS]`, `[CABLES / STAND]`; rates `£[PRICE]` (day and weekend) and `£[DEPOSIT]`; `[DELIVERY AREA]`; deposit refund time `[X]` days; `[CANCELLATION POLICY]`; and a real photo of the speaker (currently `images/item-1.svg`)
+- Hire page (`hire.html`): what cables or stand are included `[CABLES / STAND]`; rates `£[PRICE]` (day and weekend) and `£[DEPOSIT]`; deposit refund time `[X]` days; `[CANCELLATION POLICY]`; and a real photo of the speaker (currently `images/item-1.svg`)
