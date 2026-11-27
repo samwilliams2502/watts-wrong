@@ -567,19 +567,19 @@ a:hover { text-decoration-thickness: 2px; }
 /* Service cards with a photo behind them.
    Photos: Akai reel-to-reel by David James and espresso pour by Nenad Kaevik, both on Unsplash. */
 .service-card--photo {
-  position: relative; overflow: hidden; isolation: isolate;
+  position: relative; background-blend-mode: normal; overflow: hidden; isolation: isolate;
   color: var(--on-dark); border-color: transparent;
   background-color: #1c1a19; background-size: cover; background-repeat: no-repeat;
   min-height: 30rem;
 }
 .service-card--photo::before {
   content: ""; position: absolute; inset: 0; z-index: -1;
-  background: linear-gradient(180deg, rgba(20, 19, 18, 0.2) 0%, rgba(20, 19, 18, 0.62) 38%, rgba(20, 19, 18, 0.9) 70%, rgba(20, 19, 18, 0.95) 100%);
+  background: linear-gradient(180deg, rgba(20, 19, 18, 0) 0%, rgba(20, 19, 18, 0.3) 35%, rgba(20, 19, 18, 0.62) 65%, rgba(20, 19, 18, 0.78) 100%);
 }
 .service-card--audio.service-card--photo { background-image: url("../images/service-audio.jpg"); background-position: center 35%; border-top-color: var(--red); }
 .service-card--coffee.service-card--photo { background-image: url("../images/service-coffee.jpg"); background-position: center 40%; border-top-color: var(--accent-amber); }
 .service-card--photo h3 { color: #fff; font-size: 1.7rem; margin-top: 9rem; text-shadow: 0 1px 12px rgba(0,0,0,0.6); }
-.service-card--photo .service-card__desc { color: #e4e1da; }
+.service-card--photo .service-card__desc { color: #f2efe8; text-shadow: 0 1px 8px rgba(0, 0, 0, 0.75); }
 .service-card--photo .service-tiles li {
   background: rgba(20, 19, 18, 0.6); border-color: rgba(255, 255, 255, 0.14);
   -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px);
@@ -593,11 +593,24 @@ a:hover { text-decoration-thickness: 2px; }
 .service-card--photo:hover { border-color: transparent; }
 @media (max-width: 959px) {
   /* Tall stacked cards: show the photo across the top, solid charcoal behind the text */
-  .service-card--photo { background-size: 100% auto; background-position: center top; }
+  .service-card--photo, .service-card--audio.service-card--photo { background-size: 100% auto; background-position: center top; }
   .service-card--coffee.service-card--photo { background-size: 120% auto; background-position: 45% -5.5rem; }
-  .service-card--photo::before { background: linear-gradient(180deg, rgba(20, 19, 18, 0.15) 0%, rgba(20, 19, 18, 0.7) 9rem, #141312 15rem); }
+  .service-card--photo::before { background: linear-gradient(180deg, rgba(20, 19, 18, 0) 0%, rgba(20, 19, 18, 0.45) 9rem, rgba(20, 19, 18, 0.92) 16rem); }
 }
 @media (min-width: 960px) { .service-card--photo h3 { margin-top: 11rem; } }
+
+/* Service sub-tiles are links to the Sell page */
+.service-tiles li { padding: 0; }
+.service-tile {
+  display: block; height: 100%; text-decoration: none; color: inherit;
+  padding: var(--space-3) var(--space-3) var(--space-3) calc(var(--space-3) + 3px);
+  border-radius: inherit;
+}
+.service-tile::after { content: " \2192"; position: absolute; right: var(--space-3); top: var(--space-3); opacity: 0; transition: opacity 0.15s ease, transform 0.15s ease; font-weight: 600; }
+.service-tiles li:hover .service-tile::after, .service-tile:focus-visible::after { opacity: 1; transform: translateX(2px); }
+.service-card--photo .service-tile::after { color: var(--accent-amber-bright); }
+.service-card--photo .service-tiles li { background: rgba(20, 19, 18, 0.66); }
+.service-tile:focus-visible { outline: 2px solid var(--on-dark); outline-offset: 2px; }
 
 /* --------------------------------------------------------------------------
    9. Footer
