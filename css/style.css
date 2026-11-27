@@ -447,6 +447,24 @@ a:hover { text-decoration-thickness: 2px; }
 .prose li::marker { color: var(--red); }
 .prose strong { color: var(--ink); }
 
+/* Hire page */
+.band--tight { padding: var(--space-4) 0; }
+.hire-item { display: grid; background: var(--paper); border: var(--hairline); border-radius: var(--radius); overflow: hidden; }
+.hire-item img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-bottom: var(--hairline); }
+.hire-item__body { padding: var(--space-4); }
+.hire-item__body h3 { font-size: 1.45rem; margin-bottom: var(--space-2); }
+.hire-item__body > p { color: var(--ink-2); }
+.hire-item__specs { margin: var(--space-4) 0; }
+.rates { display: grid; gap: 1px; background: var(--line); border: var(--hairline); border-radius: var(--radius-sm); overflow: hidden; margin-bottom: var(--space-4); }
+.rates__row { display: flex; justify-content: space-between; align-items: center; gap: var(--space-3); padding: 0.75rem var(--space-3); background: #efece6; }
+.rates__row .price { font-size: 1.1rem; white-space: nowrap; }
+@media (min-width: 860px) {
+  .hire-item { grid-template-columns: 5fr 6fr; }
+  .hire-item img { height: 100%; aspect-ratio: auto; border-bottom: 0; border-right: var(--hairline); }
+  .hire-item__body { padding: var(--space-5); }
+  .band--tight { padding: var(--space-5) 0; }
+}
+
 /* --------------------------------------------------------------------------
    9. Footer
    -------------------------------------------------------------------------- */

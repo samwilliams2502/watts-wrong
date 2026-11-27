@@ -8,6 +8,7 @@ Static website for Watts Wrong: we buy broken audio gear and coffee machines, re
 index.html      Home page
 sell.html       Sell us your gear (form, what we buy, FAQ)
 for-sale.html   For sale (eBay link, featured items, our promise)
+hire.html       Equipment hire (QTX QX12PA PA speaker), rates, how it works, hire terms
 about.html      About us (bios, why we do this, safety, contact)
 css/style.css   The one stylesheet. Design tokens (colours, fonts, spacing) are at the top.
 js/nav.js       Mobile menu toggle
@@ -81,3 +82,4 @@ Search the code for `[` to find them all:
 - `[TOWN]` and `[COUNTY]` in the structured data at the top of `index.html`
 - Privacy notice (`privacy.html`): `[DATE]` and `[12 months]` retention period. Also add a link to the privacy notice inside your Tally form
 - Homepage "Featured refurbished gear": the three sample listings and prices are made up. Replace or remove before launch
+- Hire page (`hire.html`): speaker specs `[POWER]`, `[INPUTS]`, `[CABLES / STAND]`; rates `£[PRICE]` (day and weekend) and `£[DEPOSIT]`; `[DELIVERY AREA]`; deposit refund time `[X]` days; `[CANCELLATION POLICY]`; and a real photo of the speaker (currently `images/item-1.svg`)
