@@ -564,6 +564,41 @@ a:hover { text-decoration-thickness: 2px; }
 .hire-item--brass { border-top: 3px solid var(--accent-amber); }
 .cta-band { border-top: 2px solid var(--accent-amber); }
 
+/* Service cards with a photo behind them.
+   Photos: Akai reel-to-reel by David James and espresso pour by Nenad Kaevik, both on Unsplash. */
+.service-card--photo {
+  position: relative; overflow: hidden; isolation: isolate;
+  color: var(--on-dark); border-color: transparent;
+  background-color: #1c1a19; background-size: cover; background-repeat: no-repeat;
+  min-height: 30rem;
+}
+.service-card--photo::before {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background: linear-gradient(180deg, rgba(20, 19, 18, 0.2) 0%, rgba(20, 19, 18, 0.62) 38%, rgba(20, 19, 18, 0.9) 70%, rgba(20, 19, 18, 0.95) 100%);
+}
+.service-card--audio.service-card--photo { background-image: url("../images/service-audio.jpg"); background-position: center 35%; border-top-color: var(--red); }
+.service-card--coffee.service-card--photo { background-image: url("../images/service-coffee.jpg"); background-position: center 40%; border-top-color: var(--accent-amber); }
+.service-card--photo h3 { color: #fff; font-size: 1.7rem; margin-top: 9rem; text-shadow: 0 1px 12px rgba(0,0,0,0.6); }
+.service-card--photo .service-card__desc { color: #e4e1da; }
+.service-card--photo .service-tiles li {
+  background: rgba(20, 19, 18, 0.6); border-color: rgba(255, 255, 255, 0.14);
+  -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px);
+}
+.service-card--photo .service-tiles li::before { background: rgba(255, 255, 255, 0.25); }
+.service-card--photo .service-tiles h4 { color: #fff; }
+.service-card--photo .service-tiles p { color: #d6d2ca; }
+.service-card--photo .service-tiles li:hover { background: rgba(20, 19, 18, 0.78); box-shadow: none; }
+.service-card--audio.service-card--photo .service-tiles li:hover { border-color: rgba(200, 62, 43, 0.8); }
+.service-card--coffee.service-card--photo .service-tiles li:hover { border-color: rgba(194, 120, 3, 0.85); }
+.service-card--photo:hover { border-color: transparent; }
+@media (max-width: 959px) {
+  /* Tall stacked cards: show the photo across the top, solid charcoal behind the text */
+  .service-card--photo { background-size: 100% auto; background-position: center top; }
+  .service-card--coffee.service-card--photo { background-size: 120% auto; background-position: 45% -5.5rem; }
+  .service-card--photo::before { background: linear-gradient(180deg, rgba(20, 19, 18, 0.15) 0%, rgba(20, 19, 18, 0.7) 9rem, #141312 15rem); }
+}
+@media (min-width: 960px) { .service-card--photo h3 { margin-top: 11rem; } }
+
 /* --------------------------------------------------------------------------
    9. Footer
    -------------------------------------------------------------------------- */
