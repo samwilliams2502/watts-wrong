@@ -95,30 +95,87 @@
         <div class="band__head">
           <span class="eyebrow">Services</span>
           <h2 id="fix-title">What we repair &amp; refurbish</h2>
-          <p>Whether it won't power on, has a fault or intermittent power, we'll diagnose it properly. Audio and coffee machines are our speciality, but we'll consider any electronics.</p>
+          <p>Whether it won't power on, has a fault or intermittent power, we'll diagnose it properly and fix it at component level.</p>
         </div>
-        <div class="grid grid--2">
-          <article class="panel">
+
+        <div class="services">
+          <!-- Card 1: Audio -->
+          <article class="service-card">
+            <div class="service-card__head">
+              <svg class="service-card__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="4" width="22" height="40" rx="2.5"/>
+                <circle cx="20" cy="13" r="3.5"/>
+                <circle cx="20" cy="30" r="8"/>
+                <circle cx="20" cy="30" r="2.5"/>
+                <path d="M36 18v12M40 14v20M44 21v6"/>
+              </svg>
+              <span class="service-card__badge">01 // Audio</span>
+            </div>
             <h3>Audio equipment</h3>
-            <p>Hi-fi, PA and DJ equipment, from single speakers to full rigs.</p>
-            <ul class="spec-list">
-              <li><span>Speakers &amp; studio monitors</span><span class="mono">Amp boards, drivers</span></li>
-              <li><span>Amplifiers &amp; receivers</span><span class="mono">PSU, output stage</span></li>
-              <li><span>Mixers &amp; DJ controllers</span><span class="mono">Faders, pots, jacks</span></li>
-              <li><span>Turntables</span><span class="mono">Motor, belt, speed</span></li>
+            <p class="service-card__desc">Hi-fi, PA, and studio gear, from single active monitors to full DJ setups.</p>
+            <ul class="service-tiles">
+              <li>
+                <h4>Speakers &amp; monitors</h4>
+                <p>Blown amp boards, reconing, power rails</p>
+              </li>
+              <li>
+                <h4>Amplifiers &amp; receivers</h4>
+                <p>Protection faults, output transistors, PSU caps</p>
+              </li>
+              <li>
+                <h4>Mixers &amp; DJ controllers</h4>
+                <p>Scratchy faders, dead channels, jack sockets</p>
+              </li>
+              <li>
+                <h4>Turntables</h4>
+                <p>Belt &amp; motor swaps, pitch calibration, RCA rewiring</p>
+              </li>
             </ul>
           </article>
-          <article class="panel">
+
+          <!-- Card 2: Coffee -->
+          <article class="service-card">
+            <div class="service-card__head">
+              <svg class="service-card__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 14h26v4a10 10 0 0 1-10 10h-6A10 10 0 0 1 4 18z"/>
+                <path d="M30 17h14"/>
+                <path d="M11 28v4M23 28v4"/>
+                <path d="M10 38h14v4a2 2 0 0 1-2 2H12a2 2 0 0 1-2-2z"/>
+                <path d="M14 4v5M20 4v5"/>
+                <circle cx="38" cy="30" r="6"/>
+                <path d="M38 30l3-3"/>
+              </svg>
+              <span class="service-card__badge">02 // Coffee</span>
+            </div>
             <h3>Coffee machines</h3>
-            <p>Boiler leaks, pump failures, grinder jams, and full descaling.</p>
-            <ul class="spec-list">
-              <li><span>Bean-to-cup machines</span><span class="mono">Brew unit, grinder</span></li>
-              <li><span>Espresso machines</span><span class="mono">Boiler, group head</span></li>
-              <li><span>Leaks &amp; pressure faults</span><span class="mono">Seals, pumps, valves</span></li>
-              <li><span>Servicing</span><span class="mono">Descale, gaskets</span></li>
+            <p class="service-card__desc">Domestic and prosumer espresso &amp; bean-to-cup machines serviced and rebuilt.</p>
+            <ul class="service-tiles">
+              <li>
+                <h4>Espresso machines</h4>
+                <p>Boiler elements, group head seals, OPV valves</p>
+              </li>
+              <li>
+                <h4>Bean-to-cup machines</h4>
+                <p>Brew unit rebuilds, grinder burrs, flow meters</p>
+              </li>
+              <li>
+                <h4>Leaks &amp; pressure faults</h4>
+                <p>Pumps, solenoid valves, hoses and O-rings</p>
+              </li>
+              <li>
+                <h4>Full bench servicing</h4>
+                <p>Descale, seal kits, pressure and temperature checks</p>
+              </li>
             </ul>
           </article>
         </div>
+
+        <!-- Other electronics callout -->
+        <a class="services-callout" href="sell.html">
+          <span class="services-callout__label">Other electronics</span>
+          <span class="services-callout__text"><strong>Got something else broken?</strong> We also take on synthesisers, guitar amps, power tools, and vintage electronics.</span>
+          <span class="services-callout__cta">Ask if we can fix it <span aria-hidden="true">&rarr;</span></span>
+        </a>
       </div>
     </section>
 

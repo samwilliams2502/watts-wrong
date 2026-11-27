@@ -335,6 +335,68 @@ a:hover { text-decoration-thickness: 2px; }
 .cta-band h2 { margin-bottom: var(--space-2); }
 .cta-band p { margin: 0; color: var(--on-dark-2); max-width: 55ch; }
 
+/* Services (homepage): two main cards with 2x2 sub-tiles, plus a callout strip */
+.services { display: grid; gap: var(--space-4); }
+.service-card {
+  display: flex; flex-direction: column;
+  background: var(--paper); border: var(--hairline); border-radius: var(--radius);
+  padding: var(--space-4);
+  transition: border-color 0.2s ease;
+}
+.service-card:hover { border-color: #a9a59d; }
+.service-card__head { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--space-3); margin-bottom: var(--space-4); }
+.service-card__icon {
+  width: 56px; height: 56px; padding: 8px; flex: none;
+  color: var(--ink); background: var(--stone-deep); border: var(--hairline); border-radius: var(--radius);
+}
+.service-card__icon path:first-of-type { stroke: var(--red); }
+.service-card__badge {
+  font-family: var(--font-mono); font-size: var(--fs-xs); font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase;
+  color: var(--ink-3); border: var(--hairline); border-radius: var(--radius-sm); padding: 0.2rem 0.5rem; white-space: nowrap;
+}
+.service-card h3 { font-size: 1.45rem; margin-bottom: var(--space-2); }
+.service-card__desc { color: var(--ink-2); margin-bottom: var(--space-4); }
+
+.service-tiles { list-style: none; margin: auto 0 0; padding: 0; display: grid; gap: var(--space-2); }
+.service-tiles li {
+  position: relative;
+  padding: var(--space-3) var(--space-3) var(--space-3) calc(var(--space-3) + 3px);
+  background: #efece6; border: 1px solid #e2dfd8; border-radius: var(--radius-sm);
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+.service-tiles li::before {
+  content: ""; position: absolute; left: 0; top: var(--space-3); bottom: var(--space-3);
+  width: 3px; border-radius: 0 2px 2px 0; background: var(--line); transition: background 0.15s ease;
+}
+.service-tiles li:hover { background: var(--paper); border-color: var(--line); }
+.service-tiles li:hover::before { background: var(--red); }
+.service-tiles h4 { font-family: var(--font-body); font-size: 1rem; font-weight: 700; margin: 0 0 0.15rem; }
+.service-tiles p { margin: 0; font-size: 0.9rem; line-height: 1.45; color: var(--ink-3); }
+
+.services-callout {
+  margin-top: var(--space-4);
+  display: grid; gap: var(--space-2);
+  padding: var(--space-4);
+  background: var(--ink); color: var(--on-dark); border-radius: var(--radius);
+  text-decoration: none; transition: background 0.15s ease;
+}
+.services-callout:hover { background: #26262b; }
+.services-callout__label { font-family: var(--font-mono); font-size: var(--fs-xs); letter-spacing: 0.06em; text-transform: uppercase; color: var(--red-on-dark); }
+.services-callout__text { color: var(--on-dark-2); }
+.services-callout__text strong { color: var(--on-dark); }
+.services-callout__cta { font-weight: 700; color: var(--on-dark); }
+.services-callout__cta span { display: inline-block; transition: transform 0.15s ease; color: var(--red-on-dark); }
+.services-callout:hover .services-callout__cta span { transform: translateX(4px); }
+
+@media (min-width: 600px) {
+  .service-tiles { grid-template-columns: 1fr 1fr; }
+}
+@media (min-width: 960px) {
+  .services { grid-template-columns: 1fr 1fr; align-items: stretch; }
+  .service-card { padding: var(--space-5); }
+  .services-callout { grid-template-columns: auto 1fr auto; align-items: center; gap: var(--space-5); padding: var(--space-4) var(--space-5); }
+}
+
 /* --------------------------------------------------------------------------
    8. Page specifics
    -------------------------------------------------------------------------- */
