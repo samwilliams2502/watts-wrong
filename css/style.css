@@ -631,7 +631,7 @@ a:hover { text-decoration-thickness: 2px; }
 .bench__single { position: relative; border-bottom: var(--hairline); }
 .bench__single img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
 .bench--feature { border-top: 3px solid var(--red); }
-.bench__note { margin: var(--space-3) 0 0; font-size: 0.8rem; color: var(--ink-3); }
+.bench__note { margin: var(--space-2) 0 0; font-size: 0.7rem; color: var(--ink-3); opacity: 0.85; }
 @media (min-width: 600px) and (max-width: 859px) { .bench-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (min-width: 860px) {
   .bench-grid { grid-template-columns: repeat(3, 1fr); }
