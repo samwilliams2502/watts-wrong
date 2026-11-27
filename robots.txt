@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://samwilliams2502.github.io/watts-wrong/sitemap.xml

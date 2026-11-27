@@ -13,6 +13,9 @@ css/style.css   The one stylesheet. Design tokens (colours, fonts, spacing) are 
 js/nav.js       Mobile menu toggle
 404.html        "Page not found" page (GitHub Pages uses it automatically)
 favicon.svg     Tab icon
+privacy.html    Privacy notice (UK GDPR) for the Tally form, linked from every footer
+sitemap.xml     Page list for search engines
+robots.txt      Points search engines at the sitemap
 js/items.js     Featured items on the For sale page. Edit the list at the top to add or remove items.
 images/         Images. The before/after SVGs are placeholders to swap for real photos.
 ```
@@ -49,7 +52,7 @@ git push
 
 When you point your own domain at the site, also:
 
-1. Replace `https://samwilliams2502.github.io/watts-wrong/` with your domain in the link-preview tags (`og:url`, `og:image`, `twitter:image`) at the top of every page.
+1. Replace `https://samwilliams2502.github.io/watts-wrong/` with your domain everywhere it appears: the canonical and link-preview tags at the top of every page, the structured data in `index.html`, `sitemap.xml` and `robots.txt`. (Search engines only read `robots.txt` at the root of a domain, so it starts working once you're on your own domain.)
 2. Tick **Enforce HTTPS** in Settings > Pages once the certificate is ready.
 
 ### Analytics (GoatCounter)
@@ -75,3 +78,6 @@ Search the code for `[` to find them all:
 - For sale page: `[EBAY-STORE]` in the eBay shop link (`for-sale.html`)
 - For sale page: the three example items in `js/items.js` (names, prices, photos, `[LISTING-ID]` links). Make the list `[]` to show the "Nothing listed right now" message
 - About page: bio photos `images/sam-w.svg` and `images/sam-h.svg`, and check the bios read right
+- `[TOWN]` and `[COUNTY]` in the structured data at the top of `index.html`
+- Privacy notice (`privacy.html`): `[DATE]` and `[12 months]` retention period. Also add a link to the privacy notice inside your Tally form
+- Homepage "Featured refurbished gear": the three sample listings and prices are made up. Replace or remove before launch
