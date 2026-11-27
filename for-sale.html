@@ -11,6 +11,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/nav.js" defer></script>
+  <script src="js/items.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -39,17 +40,46 @@
   <!-- ===== End shared header ===== -->
 
   <main id="main">
+    <!-- Intro -->
     <section class="page-header">
       <div class="container">
-        <h1>For sale</h1>
-        <p>Repaired, tested and PAT tested where it plugs in. Honest descriptions, always.</p>
+        <span class="eyebrow eyebrow--light">For sale</span>
+        <h1>Fixed, tested and ready for a new home.</h1>
+        <p>Every item we sell has been repaired and properly tested. If it plugs into the mains, it's PAT tested too. We tell you exactly what was wrong and what we fixed, scuffs and all.</p>
+        <div class="btn-group page-header__actions">
+          <!-- Replace [EBAY-STORE] with your eBay shop name -->
+          <a class="btn btn--primary" href="https://www.ebay.co.uk/str/[EBAY-STORE]" target="_blank" rel="noopener">See everything on our eBay shop</a>
+        </div>
       </div>
     </section>
-    <section class="section">
+
+    <!-- Featured items (edit them in js/items.js) -->
+    <section class="section" aria-labelledby="featured-title">
       <div class="container">
-        <div class="placeholder-note">
-          <p>Featured items and our eBay link are coming in a later stage.</p>
-          <a class="btn btn--primary" href="index.html">Back to home</a>
+        <h2 id="featured-title">Featured items</h2>
+        <p class="section-intro">A few of our latest fixes. Tap through to eBay to buy, ask questions or see more photos.</p>
+        <div class="items-grid" id="items-grid"></div>
+        <div class="items-empty" id="items-empty" hidden>
+          <p><strong>Nothing listed right now.</strong> Follow us on <a href="https://www.instagram.com/[INSTAGRAM-HANDLE]/" rel="noopener">Instagram</a> for new drops.</p>
+        </div>
+        <noscript>
+          <div class="items-empty">
+            <p>See our latest items on <a href="https://www.ebay.co.uk/str/[EBAY-STORE]">our eBay shop</a>.</p>
+          </div>
+        </noscript>
+      </div>
+    </section>
+
+    <!-- Our promise -->
+    <section class="section section--alt" aria-labelledby="promise-title">
+      <div class="container container--narrow">
+        <div class="promise">
+          <h2 id="promise-title">Our promise</h2>
+          <ul class="promise__list">
+            <li><strong>PAT tested.</strong> Every mains-powered item is safety tested before it leaves us.</li>
+            <li><strong>[30]-day returns.</strong> Not happy? Send it back within [30] days and we'll put it right.</li>
+            <li><strong>Honest fault history.</strong> We tell you what was broken, what we did, and anything that's still not perfect.</li>
+          </ul>
         </div>
       </div>
     </section>

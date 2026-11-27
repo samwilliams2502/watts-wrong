@@ -39,17 +39,97 @@
   <!-- ===== End shared header ===== -->
 
   <main id="main">
+    <!-- Intro -->
     <section class="page-header">
       <div class="container">
-        <h1>About us</h1>
-        <p>Two students, one workbench, and a lot of broken kit.</p>
+        <span class="eyebrow eyebrow--light">About us</span>
+        <h1>Two Sams, one workbench, a lot of broken kit.</h1>
+        <p>One of us finds the gear, the other one fixes it. Between us, we give good kit a second life.</p>
       </div>
     </section>
-    <section class="section">
+
+    <!-- Who we are -->
+    <section class="section" aria-labelledby="who-title">
       <div class="container">
-        <div class="placeholder-note">
-          <p>Our story, bios and contact details are coming in a later stage.</p>
-          <a class="btn btn--primary" href="index.html">Back to home</a>
+        <h2 id="who-title">Who we are</h2>
+        <div class="grid grid--2">
+          <article class="bio card">
+            <img class="bio__photo" src="images/sam-w.svg" alt="Placeholder photo of Sam W." width="600" height="600" loading="lazy">
+            <div>
+              <h3>Sam W.</h3>
+              <p class="bio__role">Sourcing and sales</p>
+              <p>Sam W. is a Politics student who spent last summer flipping vintage tech, and got properly hooked. Sam W. knows what kit is worth, where to find it, and who wants to buy it. Now the two Sams have teamed up to take things further. If you're selling to us, Sam W. is probably who you'll hear from.</p>
+            </div>
+          </article>
+          <article class="bio card">
+            <img class="bio__photo" src="images/sam-h.svg" alt="Placeholder photo of Sam H." width="600" height="600" loading="lazy">
+            <div>
+              <h3>Sam H.</h3>
+              <p class="bio__role">Repairs</p>
+              <p>Sam H. studies mechanical and electrical engineering, and is happiest with a multimeter in one hand and a soldering iron in the other. Every amp, speaker and coffee machine goes across Sam H.'s bench, gets diagnosed properly, and doesn't leave until it works like it should.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why we do this -->
+    <section class="section section--alt" aria-labelledby="why-do-title">
+      <div class="container container--narrow">
+        <h2 id="why-do-title">Why we do this</h2>
+        <p>A huge amount of perfectly good kit ends up in landfill because of one blown fuse, a tired capacitor or a perished seal. That feels like a waste, so we'd rather fix it and send it to someone who'll use it.</p>
+        <p>And honestly? There's nothing quite like hearing a dead speaker thump back into life, or pulling the first shot from a coffee machine that someone had given up on.</p>
+      </div>
+    </section>
+
+    <!-- Safety and standards -->
+    <section class="section section--dark" aria-labelledby="safety-title">
+      <div class="container">
+        <h2 id="safety-title">Safety and standards</h2>
+        <ul class="trust grid grid--3">
+          <li>
+            <span class="trust__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.4 9.3 8 11 4.6-1.7 8-6 8-11V5z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>
+            </span>
+            <div>
+              <h3>PAT tested</h3>
+              <p>We PAT test every mains-powered item before it's sold. No exceptions.</p>
+            </div>
+          </li>
+          <li>
+            <span class="trust__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
+            </span>
+            <div>
+              <h3>Honest about repairs</h3>
+              <p>We tell you what was wrong and what we repaired, so you know exactly what you're buying.</p>
+            </div>
+          </li>
+          <li>
+            <span class="trust__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+            </span>
+            <div>
+              <h3>Kit we'd use ourselves</h3>
+              <p>If we wouldn't have it in our own home, we don't sell it.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="cta">
+          <h2 id="contact-title">Say hello</h2>
+          <p>Questions, offers, or just want to show us something broken? Get in touch.</p>
+          <ul class="contact-list">
+            <li><a href="mailto:[EMAIL]">[EMAIL]</a></li>
+            <li><a href="https://www.instagram.com/[INSTAGRAM-HANDLE]/" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.tiktok.com/@[TIKTOK-HANDLE]" rel="noopener">TikTok</a></li>
+          </ul>
+          <a class="btn" href="sell.html">Sell us your broken gear</a>
         </div>
       </div>
     </section>

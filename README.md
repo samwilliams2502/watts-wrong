@@ -7,10 +7,11 @@ Static website for Watts Wrong: we buy broken audio gear and coffee machines, re
 ```
 index.html      Home page
 sell.html       Sell us your gear (form, what we buy, FAQ)
-for-sale.html   For sale (placeholder, built in stage 3)
-about.html      About us (placeholder, built in stage 3)
+for-sale.html   For sale (eBay link, featured items, our promise)
+about.html      About us (bios, why we do this, safety, contact)
 css/style.css   The one stylesheet. Design tokens (colours, fonts, spacing) are at the top.
 js/nav.js       Mobile menu toggle
+js/items.js     Featured items on the For sale page. Edit the list at the top to add or remove items.
 images/         Images. The before/after SVGs are placeholders to swap for real photos.
 ```
 
@@ -43,3 +44,6 @@ Search the code for `[` to find them all. So far:
 - Sell page: the Tally form (ID GelY6Q) is embedded. To use a different form, change the ID in `sell.html` (iframe and fallback link)
 - Sell page: `[48 hours]` reply time and `[Bath / your area]` collection area
 - Sell page: the FAQ answers are sensible starting points, edit to suit
+- For sale page: `[EBAY-STORE]` in the eBay shop link (`for-sale.html`)
+- For sale page: the three example items in `js/items.js` (names, prices, photos, `[LISTING-ID]` links). Make the list `[]` to show the "Nothing listed right now" message
+- About page: bio photos `images/sam-w.svg` and `images/sam-h.svg`, and check the bios read right

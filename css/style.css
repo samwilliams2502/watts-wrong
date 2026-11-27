@@ -448,3 +448,64 @@ a:hover { text-decoration-color: currentColor; }
 .form-fallback { margin-top: var(--space-3); font-size: var(--fs-sm); color: var(--muted); text-align: center; }
 
 .note-box--tight { margin: 0 0 var(--space-4); }
+
+/* --------------------------------------------------------------------------
+   Stage 3: For sale and About pages
+   -------------------------------------------------------------------------- */
+.items-grid { display: grid; gap: var(--space-4); }
+.item-card {
+  display: flex; flex-direction: column;
+  background: var(--white); border: 2px solid var(--ink);
+  border-radius: var(--radius-lg); box-shadow: var(--shadow-card); overflow: hidden;
+}
+.item-card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-bottom: 2px solid var(--ink); }
+.item-card__body { display: flex; flex-direction: column; flex: 1; padding: var(--space-4); }
+.item-card__body h3 { margin-bottom: var(--space-2); }
+.item-card__body p { color: var(--muted); }
+.item-card__footer {
+  margin-top: auto; padding-top: var(--space-3);
+  display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); flex-wrap: wrap;
+}
+.item-card__price { font-family: var(--font-display); font-size: 1.5rem; color: var(--red-deep); }
+
+.items-empty {
+  border: 2px dashed var(--red-deep); border-radius: var(--radius-lg);
+  padding: var(--space-5) var(--space-4); text-align: center; color: var(--muted);
+}
+.items-empty p { margin: 0; }
+
+.promise {
+  background: var(--white); border: 2px solid var(--ink); border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card); padding: var(--space-5) var(--space-4);
+}
+.promise__list { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--space-3); }
+.promise__list li { position: relative; padding-left: 2.2rem; }
+.promise__list li::before {
+  content: "\2713"; position: absolute; left: 0; top: 0.1rem;
+  display: grid; place-items: center; width: 1.5rem; height: 1.5rem;
+  background: var(--red); color: var(--cream); border-radius: 50%; font-size: 0.85rem; font-weight: 700;
+}
+
+.bio { display: grid; gap: var(--space-4); align-content: start; }
+.bio__photo { width: 140px; height: 140px; border-radius: 50%; border: 3px solid var(--ink); object-fit: cover; }
+.bio h3 { margin-bottom: var(--space-1); }
+.bio__role {
+  display: inline-block; margin-bottom: var(--space-3);
+  font-size: var(--fs-sm); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em;
+  color: var(--red-deep);
+}
+
+.contact-list {
+  list-style: none; padding: 0; margin: 0 0 var(--space-4);
+  display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-2) var(--space-4);
+  font-weight: 700; font-size: var(--fs-lg);
+}
+.cta .contact-list a { color: var(--cream); text-decoration-color: var(--cream); }
+
+@media (min-width: 600px) {
+  .items-grid { grid-template-columns: repeat(2, 1fr); }
+  .promise { padding: var(--space-5); }
+}
+@media (min-width: 860px) {
+  .items-grid { grid-template-columns: repeat(3, 1fr); }
+}
