@@ -4,6 +4,6 @@
     <rect x="30" y="30" width="540" height="540" rx="24" stroke-dasharray="12 10"/>
   </g>
   <path d="M318 170 L240 320 H292 L272 430 L360 270 H306 Z" fill="#fbf3e4" opacity="0.5"/>
-  <text x="300" y="490" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#fbf3e4">BEFORE</text>
+  <text x="300" y="490" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#fbf3e4">Photo</text>
   <text x="300" y="530" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#fbf3e4" opacity="0.8">Replace with your photo</text>
 </svg>

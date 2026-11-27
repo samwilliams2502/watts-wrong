@@ -28,8 +28,9 @@
   --bg: var(--stone);
 
   /* Fonts */
-  --font-display: "Archivo", "Helvetica Neue", Arial, sans-serif;
-  --font-body: "DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-heading: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --font-display: var(--font-heading); /* alias kept for older rules */
+  --font-body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
 
   /* Type scale */
@@ -86,6 +87,7 @@ h1, h2, h3 {
   letter-spacing: -0.02em;
   margin: 0 0 var(--space-3);
 }
+h1, h2 { letter-spacing: -0.02em; }
 h1 { font-size: var(--fs-h1); }
 h2 { font-size: var(--fs-h2); }
 h3 { font-size: var(--fs-h3); letter-spacing: -0.01em; }
@@ -103,7 +105,7 @@ a:hover { text-decoration-thickness: 2px; }
 .skip-link {
   position: absolute; left: var(--space-3); top: -100px; z-index: 100;
   background: var(--ink); color: var(--on-dark);
-  padding: var(--space-2) var(--space-3); border-radius: var(--radius-sm); font-weight: 700;
+  padding: var(--space-2) var(--space-3); border-radius: var(--radius-sm); font-weight: 600;
 }
 .skip-link:focus { top: var(--space-2); }
 
@@ -116,9 +118,7 @@ a:hover { text-decoration-thickness: 2px; }
   font-size: var(--fs-xs); letter-spacing: 0.06em; text-transform: uppercase;
 }
 .eyebrow { display: block; color: var(--red-deep); margin-bottom: var(--space-3); }
-.eyebrow::before { content: "// "; color: var(--ink-3); }
 .band--dark .eyebrow { color: var(--red-on-dark); }
-.band--dark .eyebrow::before { color: var(--on-dark-2); }
 
 .lede { font-size: var(--fs-lg); color: var(--ink-2); max-width: 58ch; }
 .band--dark .lede { color: var(--on-dark-2); }
@@ -141,7 +141,7 @@ a:hover { text-decoration-thickness: 2px; }
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2);
   min-height: 48px; padding: 0.7rem 1.3rem;
-  font-family: var(--font-body); font-size: 1rem; font-weight: 700; line-height: 1.2;
+  font-family: var(--font-body); font-size: 1rem; font-weight: 600; line-height: 1.2;
   text-decoration: none; text-align: center;
   border: 1px solid transparent; border-radius: var(--radius);
   cursor: pointer; transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
@@ -155,7 +155,7 @@ a:hover { text-decoration-thickness: 2px; }
 
 .btn-group { display: flex; flex-direction: column; gap: var(--space-3); }
 
-.text-link { font-weight: 700; text-decoration: none; border-bottom: 1px solid var(--red); padding-bottom: 1px; }
+.text-link { font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--red); padding-bottom: 1px; }
 .text-link::after { content: " \2192"; }
 .text-link:hover { color: var(--red-deep); }
 
@@ -169,21 +169,26 @@ a:hover { text-decoration-thickness: 2px; }
 .site-header__inner { display: flex; align-items: center; justify-content: space-between; min-height: var(--header-h); }
 
 .logo {
-  display: inline-flex; align-items: center; gap: var(--space-2);
-  font-family: var(--font-display); font-weight: 800; font-size: 1.25rem; letter-spacing: -0.02em;
+  display: inline-flex; align-items: stretch;
+  font-family: var(--font-heading); font-weight: 800; font-size: 1.05rem;
+  text-transform: uppercase; letter-spacing: 0.02em; line-height: 1;
   color: inherit; text-decoration: none;
+  border: 2px solid currentColor; border-radius: var(--radius-sm);
 }
+.logo__text { display: flex; align-items: center; padding: 0.45rem 0.65rem 0.4rem; }
 .logo__bolt {
-  width: 1.5em; height: 1.5em; flex: none; padding: 0.22em;
-  background: var(--red); color: #fff; border-radius: var(--radius-sm);
+  width: 2.1em; height: auto; flex: none; padding: 0.35em;
+  background: var(--red); color: #fff; border-right: 2px solid currentColor;
 }
+.site-header .logo__bolt { border-right-color: var(--ink); }
+.site-footer .logo__bolt { border-right-color: var(--on-dark); }
 
 .nav-toggle {
   display: inline-flex; align-items: center; gap: var(--space-2);
   min-height: 44px; padding: 0.5rem 0.85rem;
   background: transparent; color: var(--ink);
   border: 1px solid #b9b6af; border-radius: var(--radius);
-  font: 600 0.9rem var(--font-body); cursor: pointer;
+  font: 500 0.9rem var(--font-body); cursor: pointer;
 }
 .nav-toggle__icon,
 .nav-toggle__icon::before,
@@ -370,7 +375,7 @@ a:hover { text-decoration-thickness: 2px; }
 }
 .service-tiles li:hover { background: var(--paper); border-color: var(--line); }
 .service-tiles li:hover::before { background: var(--red); }
-.service-tiles h4 { font-family: var(--font-body); font-size: 1rem; font-weight: 700; margin: 0 0 0.15rem; }
+.service-tiles h4 { font-family: var(--font-body); font-size: 1rem; font-weight: 600; margin: 0 0 0.15rem; }
 .service-tiles p { margin: 0; font-size: 0.9rem; line-height: 1.45; color: var(--ink-3); }
 
 .services-callout {
@@ -384,7 +389,7 @@ a:hover { text-decoration-thickness: 2px; }
 .services-callout__label { font-family: var(--font-mono); font-size: var(--fs-xs); letter-spacing: 0.06em; text-transform: uppercase; color: var(--red-on-dark); }
 .services-callout__text { color: var(--on-dark-2); }
 .services-callout__text strong { color: var(--on-dark); }
-.services-callout__cta { font-weight: 700; color: var(--on-dark); }
+.services-callout__cta { font-weight: 600; color: var(--on-dark); }
 .services-callout__cta span { display: inline-block; transition: transform 0.15s ease; color: var(--red-on-dark); }
 .services-callout:hover .services-callout__cta span { transform: translateX(4px); }
 
@@ -411,7 +416,7 @@ a:hover { text-decoration-thickness: 2px; }
 .faq summary {
   list-style: none; cursor: pointer; min-height: 48px;
   display: flex; justify-content: space-between; align-items: center; gap: var(--space-3);
-  padding: var(--space-3) 0; font-weight: 700;
+  padding: var(--space-3) 0; font-weight: 600;
 }
 .faq summary::-webkit-details-marker { display: none; }
 .faq summary::after { content: "+"; flex: none; font-family: var(--font-mono); font-size: 1.3rem; color: var(--red-deep); }
@@ -464,6 +469,9 @@ a:hover { text-decoration-thickness: 2px; }
   .hire-item__body { padding: var(--space-5); }
   .band--tight { padding: var(--space-5) 0; }
 }
+
+/* Instrument-style numbers: prices, step numbers, specs */
+.price, .mono, .tag, .steps li::before, .spec-list, .rates, .bench dl, .service-card__badge, .nf-code { font-variant-numeric: tabular-nums; }
 
 /* --------------------------------------------------------------------------
    9. Footer
