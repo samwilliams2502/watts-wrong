@@ -83,3 +83,4 @@ Search the code for `[` to find them all:
 - Privacy notice (`privacy.html`): `[DATE]` and `[12 months]` retention period. Also add a link to the privacy notice inside your Tally form
 - Homepage "Featured refurbished gear": the three sample listings and prices are made up. Replace or remove before launch
 - Hire page (`hire.html`): rates `£[PRICE]` (day and weekend) and `£[DEPOSIT]`; deposit refund time `[X]` days; `[CANCELLATION POLICY]`; and a real photo of the speaker (currently `images/item-1.svg`)
+- `[TOWN/CITY]` in the footer line on every page
