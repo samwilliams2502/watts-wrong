@@ -665,21 +665,30 @@ a.tag:hover { border-color: var(--ink-3); }
 .text-link--quiet { font-weight: 500; color: var(--ink-3); border-bottom-color: var(--line); }
 .text-link--quiet::after { content: ""; }
 
-/* Sell page header: workbench photo (Oskar Kadaksoo, Unsplash) under a dark fade */
-.page-header--photo {
+/* Sell page: workbench photo (Oskar Kadaksoo, Unsplash) behind the page body,
+   in place of the off-white. Cards and the form stay on light panels. */
+.page-sell main {
   background:
-    linear-gradient(180deg, rgba(20, 19, 18, 0.72) 0%, rgba(20, 19, 18, 0.86) 55%, rgba(20, 19, 18, 0.95) 100%),
-    url("../images/hero-workbench-mobile.jpg") center 60% / cover no-repeat,
+    linear-gradient(rgba(20, 19, 18, 0.8), rgba(20, 19, 18, 0.8)),
+    url("../images/hero-workbench-mobile.jpg") center / cover no-repeat fixed,
     #141312;
 }
 @media (min-width: 860px) {
-  .page-header--photo {
+  .page-sell main {
     background:
-      linear-gradient(90deg, rgba(20, 19, 18, 0.94) 0%, rgba(20, 19, 18, 0.82) 45%, rgba(20, 19, 18, 0.5) 80%, rgba(20, 19, 18, 0.4) 100%),
-      url("../images/hero-workbench.jpg") center 55% / cover no-repeat,
+      linear-gradient(rgba(20, 19, 18, 0.78), rgba(20, 19, 18, 0.78)),
+      url("../images/hero-workbench.jpg") center / cover no-repeat fixed,
       #141312;
   }
 }
+.page-sell main > .band:not(.band--dark) { background: transparent; color: var(--on-dark); border-bottom-color: rgba(255, 255, 255, 0.1); }
+.page-sell main > .band:not(.band--dark) .lede,
+.page-sell main > .band:not(.band--dark) .band__head p,
+.page-sell main > .band:not(.band--dark) .form-fallback { color: var(--on-dark-2); }
+.page-sell main > .band:not(.band--dark) .form-fallback a { color: var(--on-dark); }
+.page-sell .panel, .page-sell .form-embed, .page-sell .note { color: var(--ink); }
+.page-sell .faq { background: var(--paper); color: var(--ink); border: var(--hairline); border-radius: var(--radius-lg); padding: 0 var(--space-4); }
+.page-sell .faq details:last-child { border-bottom: 0; }
 
 /* --------------------------------------------------------------------------
    9. Footer
