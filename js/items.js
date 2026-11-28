@@ -18,35 +18,7 @@
    To show nothing: make it  const ITEMS = [];
    ========================================================================== */
 
-const ITEMS = [
-  {
-    name: "Example: active PA speaker",
-    description: "No power. Failed PSU filter capacitors replaced, 4-hour soak test at volume. Light scuffs on the cabinet.",
-    grade: "B",
-    pat: true,
-    price: "£[PRICE]",
-    image: "images/item-1.svg",
-    url: "https://www.ebay.co.uk/itm/[LISTING-ID]"
-  },
-  {
-    name: "Example: bean-to-cup coffee machine",
-    description: "Leaking from the brew unit. New seals, full descale and service.",
-    grade: "A",
-    pat: true,
-    price: "£[PRICE]",
-    image: "images/item-2.svg",
-    url: "https://www.ebay.co.uk/itm/[LISTING-ID]"
-  },
-  {
-    name: "Example: vintage turntable",
-    description: "Platter not turning. New belt, motor cleaned, speed calibrated with a strobe disc. New stylus fitted.",
-    grade: "B",
-    pat: true,
-    price: "£[PRICE]",
-    image: "images/item-3.svg",
-    url: "https://www.ebay.co.uk/itm/[LISTING-ID]"
-  }
-];
+const ITEMS = [];
 
 /* --------------------------------------------------------------------------
    You shouldn't need to edit below this line.
