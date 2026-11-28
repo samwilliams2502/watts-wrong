@@ -665,6 +665,22 @@ a.tag:hover { border-color: var(--ink-3); }
 .text-link--quiet { font-weight: 500; color: var(--ink-3); border-bottom-color: var(--line); }
 .text-link--quiet::after { content: ""; }
 
+/* Homepage hero: workbench photo (Oskar Kadaksoo, Unsplash) under a dark fade */
+.hero--home {
+  background:
+    linear-gradient(180deg, rgba(20, 19, 18, 0.72) 0%, rgba(20, 19, 18, 0.84) 45%, rgba(20, 19, 18, 0.94) 100%),
+    url("../images/hero-workbench-mobile.jpg") center 30% / cover no-repeat,
+    #141312;
+}
+@media (min-width: 860px) {
+  .hero--home {
+    background:
+      linear-gradient(90deg, rgba(20, 19, 18, 0.94) 0%, rgba(20, 19, 18, 0.84) 40%, rgba(20, 19, 18, 0.5) 75%, rgba(20, 19, 18, 0.35) 100%),
+      url("../images/hero-workbench.jpg") center 45% / cover no-repeat,
+      #141312;
+  }
+}
+
 /* --------------------------------------------------------------------------
    9. Footer
    -------------------------------------------------------------------------- */
