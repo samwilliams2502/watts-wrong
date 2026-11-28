@@ -18,6 +18,7 @@ favicon.svg     Tab icon
 privacy.html    Privacy notice (UK GDPR) for the Tally form, linked from every footer
 sitemap.xml     Page list for search engines
 robots.txt      Points search engines at the sitemap
+js/parallax.js  Sell page: pans the backdrop photo as you scroll
 js/items.js     Featured items on the For sale page. Edit the list at the top to add or remove items.
 images/         Images. The before/after SVGs are placeholders to swap for real photos.
 ```
