@@ -690,6 +690,22 @@ a.tag:hover { border-color: var(--ink-3); }
 .page-sell .faq { background: var(--paper); color: var(--ink); border: var(--hairline); border-radius: var(--radius-lg); padding: 0 var(--space-4); }
 .page-sell .faq details:last-child { border-bottom: 0; }
 
+/* Homepage hero: black-and-white multimeter photo (Pixabay) under a dark fade */
+.hero--home {
+  background:
+    linear-gradient(180deg, rgba(20, 19, 18, 0.7) 0%, rgba(20, 19, 18, 0.84) 45%, rgba(20, 19, 18, 0.94) 100%),
+    url("../images/hero-multimeter-mobile.jpg") center / cover no-repeat,
+    #141312;
+}
+@media (min-width: 860px) {
+  .hero--home {
+    background:
+      linear-gradient(90deg, rgba(20, 19, 18, 0.95) 0%, rgba(20, 19, 18, 0.85) 38%, rgba(20, 19, 18, 0.45) 72%, rgba(20, 19, 18, 0.3) 100%),
+      url("../images/hero-multimeter.jpg") 70% center / cover no-repeat,
+      #141312;
+  }
+}
+
 /* --------------------------------------------------------------------------
    9. Footer
    -------------------------------------------------------------------------- */
