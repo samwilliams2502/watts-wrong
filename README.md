@@ -20,7 +20,6 @@ sitemap.xml     Page list for search engines
 robots.txt      Points search engines at the sitemap
 js/parallax.js  Sell page: pans the backdrop photo as you scroll
 js/items.js     Featured items on the For sale page. Edit the list at the top to add or remove items.
-images/         Images. The before/after SVGs are placeholders to swap for real photos.
 ```
 
 The header and footer are copied into every page, between the `Shared header` and `Shared footer` comments. If you change one, change it on every page.
@@ -37,9 +36,9 @@ Then open http://localhost:8000. To check the phone layout, open your browser's 
 
 Links between pages have no `.html` ending (e.g. `/hire`), the same as the live site on GitHub Pages. `serve.py` handles that locally. Double-clicking the HTML files or using plain `python -m http.server` won't follow those links.
 
-## Swapping in real before/after photos
+## Adding a past project
 
-Put your photos in `images/` (square photos work best, around 800x800 JPG), then in `index.html` change each `src="images/before-1.svg"` to your file name and update the `alt` text to describe the photo.
+Past projects live on `projects.html`. To add one, copy the `<figure class="bench bench--feature">` block, change the photo, title and fault log, and save the photo in `images/`. The newest project can also go on the homepage, in the "Past projects" section of `index.html`.
 
 ## Live site and deploying
 
@@ -74,7 +73,6 @@ Search the code for `[` to find them all:
 - `[INSTAGRAM-HANDLE]` and `[TIKTOK-HANDLE]` in the footer of every page, on the About page and in the For sale "nothing listed" message
 - `[30]`-day returns on the home page and For sale page
 - `[MYCODE]` for GoatCounter (see above)
-- Before/after images in `images/`
 - Sell page: the Tally form (ID GelY6Q) is embedded. To use a different form, change the ID in `sell.html` (iframe and fallback link)
 - Sell page: `[48 hours]` reply time
 - Sell page: the FAQ answers are sensible starting points, edit to suit

@@ -701,6 +701,10 @@ a.tag:hover { border-color: var(--ink-3); }
   }
 }
 
+/* Past projects */
+.projects-more { margin: var(--space-4) 0 0; color: var(--ink-2); }
+.band__head--row .btn { white-space: nowrap; }
+
 /* --------------------------------------------------------------------------
    9. Footer
    -------------------------------------------------------------------------- */
