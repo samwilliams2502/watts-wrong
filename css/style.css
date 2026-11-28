@@ -676,7 +676,7 @@ a.tag:hover { border-color: var(--ink-3); }
   .hero--home {
     background:
       linear-gradient(90deg, rgba(20, 19, 18, 0.94) 0%, rgba(20, 19, 18, 0.84) 40%, rgba(20, 19, 18, 0.5) 75%, rgba(20, 19, 18, 0.35) 100%),
-      url("../images/hero-workbench.jpg") center 55% / cover no-repeat,
+      url("../images/hero-workbench.jpg") center bottom / cover no-repeat,
       #141312;
   }
 }
