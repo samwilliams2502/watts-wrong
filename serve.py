@@ -18,6 +18,11 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             self.path = self.path.split("?", 1)[0].split("#", 1)[0] + ".html"
         return super().send_head()
 
+    def end_headers(self):
+        # Never cache during local preview, so edits always show on refresh
+        self.send_header("Cache-Control", "no-store")
+        super().end_headers()
+
 
 if __name__ == "__main__":
     port = int(sys.argv[1]) if len(sys.argv) > 1 else 8000
