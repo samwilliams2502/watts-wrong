@@ -670,12 +670,16 @@ a.tag:hover { border-color: var(--ink-3); }
 .page-sell main { position: relative; isolation: isolate; background: #141312; }
 /* Real <img> layer behind the page content (no CSS background tricks) */
 .page-bg { position: absolute; inset: 0; z-index: -1; pointer-events: none; }
-.page-bg img { position: sticky; top: 0; width: 100%; height: 100vh; object-fit: cover; object-position: center 55%; display: block; }
-.page-bg::after { content: ""; position: absolute; inset: 0; background: rgba(20, 19, 18, 0.78); }
+.page-bg img { position: sticky; top: 0; width: 100%; height: 100vh; object-fit: cover; object-position: center 12%; display: block; }
+.page-bg::after { content: ""; position: absolute; inset: 0; background: rgba(20, 19, 18, 0.66); }
 .page-sell main > .band:not(.band--dark) { background: transparent; color: var(--on-dark); border-bottom-color: rgba(255, 255, 255, 0.1); }
 .page-sell main > .band:not(.band--dark) .lede,
 .page-sell main > .band:not(.band--dark) .band__head p,
-.page-sell main > .band:not(.band--dark) .form-fallback { color: var(--on-dark-2); }
+.page-sell main > .band:not(.band--dark) .form-fallback { color: var(--on-dark); }
+.page-sell main > .band:not(.band--dark) h2,
+.page-sell main > .band:not(.band--dark) .lede,
+.page-sell main > .band:not(.band--dark) .band__head p,
+.page-sell main > .band:not(.band--dark) .form-fallback { text-shadow: 0 1px 10px rgba(0, 0, 0, 0.85), 0 0 2px rgba(0, 0, 0, 0.6); }
 .page-sell main > .band:not(.band--dark) .form-fallback a { color: var(--on-dark); }
 .page-sell .panel, .page-sell .form-embed, .page-sell .note { color: var(--ink); }
 .page-sell .faq { background: var(--paper); color: var(--ink); border: var(--hairline); border-radius: var(--radius-lg); padding: 0 var(--space-4); }
