@@ -1,25 +1,37 @@
 # Watts Wrong
 
-Static website for Watts Wrong: we buy broken audio gear and coffee machines, repair them, and resell them. Hosted on GitHub Pages. Plain HTML and CSS with a tiny bit of vanilla JavaScript for the mobile menu. No frameworks, no build step, no npm.
+Public website for Watts Wrong, a small Bath business that buys broken electronics (audio gear, coffee machines and more), repairs them and resells them, and hires out PA speakers.
+
+**Live:** https://samwilliams2502.github.io/watts-wrong/
+
+- Plain HTML, CSS and a little vanilla JavaScript. No framework, no build step, no npm.
+- Hosted on GitHub Pages from `main`.
+- Mobile-first, accessible (skip link, landmarks, alt text), with structured data and link previews for search and social.
+- Seller enquiries go through an embedded Tally form; no personal data is stored in this repo.
 
 ## Structure
 
 ```
-index.html      Home page
-serve.py        Local preview server (python serve.py)
-sell.html       Sell us your gear (form, what we buy, FAQ)
-for-sale.html   For sale (eBay link, featured items, our promise)
-hire.html       Equipment hire (QTX QX12PA PA speaker), rates, how it works, hire terms
-about.html      About us (bios, why we do this, safety, contact)
-css/style.css   The one stylesheet. Design tokens (colours, fonts, spacing) are at the top.
-js/nav.js       Mobile menu toggle
-404.html        "Page not found" page (GitHub Pages uses it automatically)
-favicon.svg     Tab icon
-privacy.html    Privacy notice (UK GDPR) for the Tally form, linked from every footer
-sitemap.xml     Page list for search engines
-robots.txt      Points search engines at the sitemap
-js/parallax.js  Sell page: pans the backdrop photo as you scroll
-js/items.js     Featured items on the For sale page. Edit the list at the top to add or remove items.
+index.html       Home page
+sell.html        Sell us your gear (Tally form, what we buy, FAQ)
+for-sale.html    For sale (eBay link, featured items, our promise)
+hire.html        Equipment hire (QTX QX12PA PA speaker), rates and grading
+hire-terms.html  Hire terms (deposit, delivery, cancellations)
+returns.html     Returns policy and your statutory rights
+privacy.html     Privacy notice (UK GDPR) for the Tally form
+projects.html    Past repair projects with fault logs
+about.html       About us
+404.html         "Page not found" page (GitHub Pages uses it automatically)
+css/style.css    The one stylesheet. Design tokens (colours, fonts, spacing) are at the top.
+js/nav.js        Mobile menu toggle
+js/items.js      Featured items on the For sale page. Edit the list at the top.
+js/parallax.js   Sell page: pans the backdrop photo as you scroll
+js/tally.js      Sell page: loads the Tally form embed
+images/          Photos and icons
+favicon.svg      Tab icon
+sitemap.xml      Page list for search engines
+robots.txt       Points search engines at the sitemap
+serve.py         Local preview server (python serve.py)
 ```
 
 The header and footer are copied into every page, between the `Shared header` and `Shared footer` comments. If you change one, change it on every page.
@@ -42,13 +54,7 @@ Past projects live on `projects.html`. To add one, copy the `<figure class="benc
 
 ## Live site and deploying
 
-The site is live on GitHub Pages at https://samwilliams2502.github.io/watts-wrong/, deployed from the `main` branch, root folder. Anything pushed to `main` goes live within a minute or two:
-
-```
-git add .
-git commit -m "Describe the change"
-git push
-```
+The site is live on GitHub Pages at https://samwilliams2502.github.io/watts-wrong/, deployed from the `main` branch, root folder. Anything merged into `main` goes live within a minute or two. Make changes on a branch, open a pull request, check it, then merge.
 
 ### Custom domain
 
@@ -61,24 +67,18 @@ When you point your own domain at the site, also:
 
 The GoatCounter snippet is in every page's `<head>`, switched off. To turn it on: sign up at goatcounter.com, replace `[MYCODE]` with your code, and remove the `<!--` and `-->` around the `<script>` line on every page.
 
-## The repo is public
+## Security
 
-Anyone can read everything in this repo, including its history. Never commit personal addresses, phone numbers, passwords or API keys. The site currently contains none of these.
+- **Content Security Policy.** Every page has a CSP `<meta>` tag near the top of `<head>`. It only lets the browser load scripts, styles, fonts and frames from our own files, Google Fonts, Tally and GoatCounter, and it blocks inline scripts except the one-line `no-js` switch (allowed by its hash). If you add a new outside service (say a YouTube embed), add its address to the policy on every page or the browser will block it. If you change the `no-js` line, its hash in the policy must change too.
+- **No inline JavaScript.** Put scripts in `js/` and load them with `<script src>`.
+- **The repo is public.** Anyone can read everything in it, including its history. Never commit personal addresses, phone numbers, passwords or API keys. The site currently contains none of these.
+- The staff-only dashboard is a separate private project behind Cloudflare Access; the footer "Employee login" only links to its sign-in page.
 
 ## Placeholders to replace
 
-Search the code for `[` to find them all:
+Search the code for `[` to find them:
 
-- `[EMAIL]` in the footer of every page and on the About page
-- `[INSTAGRAM-HANDLE]` and `[TIKTOK-HANDLE]` in the footer of every page, on the About page and in the For sale "nothing listed" message
-- `[30]`-day returns on the home page and For sale page
+- `[INSTAGRAM-HANDLE]` and `[TIKTOK-HANDLE]` in the footer of every page, on the About page and on the For sale page
+- `[EBAY-STORE]` in the eBay shop link (`for-sale.html`)
 - `[MYCODE]` for GoatCounter (see above)
-- Sell page: the Tally form (ID GelY6Q) is embedded. To use a different form, change the ID in `sell.html` (iframe and fallback link)
-- Sell page: `[48 hours]` reply time
-- Sell page: the FAQ answers are sensible starting points, edit to suit
-- For sale page: `[EBAY-STORE]` in the eBay shop link (`for-sale.html`)
-- For sale page: `js/items.js` is empty, so the page shows the "Nothing listed right now" message. Add real items there when you list them
-- About page: bio photos `images/sam-w.svg` and `images/sam-h.svg`, and check the bios read right
-- Privacy notice (`privacy.html`): `[DATE]` and `[12 months]` retention period. Also add a link to the privacy notice inside your Tally form
-- Hire page (`hire.html`): rates `£[PRICE]` (day and weekend) and `£[DEPOSIT]`; deposit refund time `[X]` days; `[CANCELLATION POLICY]`; and a real photo of the speaker (currently `images/item-1.svg`)
-- Sell flow: `[PAYMENT METHOD]`, `[WHEN]` and `[OPTION]` (what happens if the fault is worse than described) on the homepage and Sell page
+- `js/items.js` is empty, so the For sale page shows "Nothing listed right now". Add real items there when you list them
