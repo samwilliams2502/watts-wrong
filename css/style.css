@@ -229,6 +229,10 @@ a:hover { text-decoration-thickness: 2px; }
   font-size: 0.7rem; font-weight: 600; color: var(--accent-amber-text); background: var(--accent-amber-tint);
   border: 1px solid #f3d27a; border-radius: var(--radius-xs);
 }
+/* Staff link: in the nav but smaller and quieter than the menu items */
+.site-nav .nav-staff a { display: inline-flex; align-items: center; gap: 0.35rem; font-size: var(--fs-sm); font-weight: 400; color: var(--ink-3); }
+.site-nav .nav-staff a:hover { color: var(--ink); }
+.site-nav .nav-staff svg { width: 0.85em; height: 0.85em; }
 .no-js .nav-toggle { display: none; }
 .no-js .site-nav { display: block; position: static; }
 .no-js .site-header__inner { flex-wrap: wrap; }
@@ -751,6 +755,9 @@ a.tag:hover { border-color: var(--ink-3); }
   .site-nav ul { display: flex; gap: var(--space-5); padding: 0; }
   .site-nav a { padding: 0.5rem 0; border: 0; font-size: 0.98rem; }
   .site-nav a[aria-current="page"] { color: var(--ink); box-shadow: inset 0 -2px 0 var(--red); }
+  .site-nav ul { align-items: center; }
+  .site-nav .nav-staff { margin-left: calc(-1 * var(--space-2)); padding-left: var(--space-4); border-left: var(--hairline); }
+  .site-nav .nav-staff a { font-size: var(--fs-xs); }
 }
 
 @media (prefers-reduced-motion: reduce) {
