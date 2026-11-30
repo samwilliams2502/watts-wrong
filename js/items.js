@@ -8,7 +8,7 @@
      name         What it is, e.g. "Pioneer PLX-500 turntable"
      description  One or two lines: the original fault and the repair work
      grade        Condition grade: "A", "B" or "C" (optional)
-     pat          true if it's mains powered and PAT tested (optional)
+     pat          true ONLY once the item has actually passed a PAT test (optional)
      price        Shown exactly as written, e.g. "£120"
      image        Path to a photo in the images/ folder (landscape, about 800x600)
      url          Link to the eBay listing
